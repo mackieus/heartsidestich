@@ -7,7 +7,7 @@
 // optional EMAIL_WEBHOOK_URL order-summary hook. Database order storage
 // is deferred; the returned orderRecord is structured so it can be saved
 // to Cloudflare D1 later without changing the frontend.
-const PRODUCTS = new Set(['North Carolina Cardinal Embroidered Tee','Raleigh Acorn Embroidered Tee','Outer Banks Lighthouse Embroidered Tee']);
+const PRODUCTS = new Set(['North Carolina Cardinal Embroidered Tee','Raleigh Acorn Embroidered Tee','Outer Banks Lighthouse Embroidered Tee','Durham Bull Embroidered Tee']);
 const SIZES = new Set(['S','M','L']);
 const UNIT_PRICE_CENTS = 2499;
 const SHIPPING_CENTS = 495;
