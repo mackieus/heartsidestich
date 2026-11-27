@@ -7,8 +7,9 @@
 // optional EMAIL_WEBHOOK_URL order-summary hook. Database order storage
 // is deferred; the returned orderRecord is structured so it can be saved
 // to Cloudflare D1 later without changing the frontend.
-const PRODUCTS = new Set(['North Carolina Cardinal Embroidered Tee','Raleigh Acorn Embroidered Tee','Outer Banks Lighthouse Embroidered Tee','Durham Bull Embroidered Tee']);
+const PRODUCTS = new Set(['North Carolina Cardinal Embroidered Tee','Raleigh Acorn Embroidered Tee','Outer Banks Lighthouse Embroidered Tee','Durham Bull Embroidered Tee','Alabama State Outline Embroidered Tee','Alaska State Outline Embroidered Tee','Arizona State Outline Embroidered Tee','Arkansas State Outline Embroidered Tee','California State Outline Embroidered Tee','Colorado State Outline Embroidered Tee','Connecticut State Outline Embroidered Tee','Delaware State Outline Embroidered Tee','Florida State Outline Embroidered Tee','Georgia State Outline Embroidered Tee','Hawaii State Outline Embroidered Tee','Idaho State Outline Embroidered Tee','Illinois State Outline Embroidered Tee','Indiana State Outline Embroidered Tee','Iowa State Outline Embroidered Tee','Kansas State Outline Embroidered Tee','Kentucky State Outline Embroidered Tee','Louisiana State Outline Embroidered Tee','Maine State Outline Embroidered Tee','Maryland State Outline Embroidered Tee','Massachusetts State Outline Embroidered Tee','Michigan State Outline Embroidered Tee','Minnesota State Outline Embroidered Tee','Mississippi State Outline Embroidered Tee','Missouri State Outline Embroidered Tee','Montana State Outline Embroidered Tee','Nebraska State Outline Embroidered Tee','Nevada State Outline Embroidered Tee','New Hampshire State Outline Embroidered Tee','New Jersey State Outline Embroidered Tee','New Mexico State Outline Embroidered Tee','New York State Outline Embroidered Tee','North Carolina State Outline Embroidered Tee','North Dakota State Outline Embroidered Tee','Ohio State Outline Embroidered Tee','Oklahoma State Outline Embroidered Tee','Oregon State Outline Embroidered Tee','Pennsylvania State Outline Embroidered Tee','Rhode Island State Outline Embroidered Tee','South Carolina State Outline Embroidered Tee','South Dakota State Outline Embroidered Tee','Tennessee State Outline Embroidered Tee','Texas State Outline Embroidered Tee','Utah State Outline Embroidered Tee','Vermont State Outline Embroidered Tee','Virginia State Outline Embroidered Tee','Washington State Outline Embroidered Tee','West Virginia State Outline Embroidered Tee','Wisconsin State Outline Embroidered Tee','Wyoming State Outline Embroidered Tee']);
 const SIZES = new Set(['S','M','L']);
+const COLORS = new Set(['True Navy','Midnight','Navy','Denim','Sapphire','Royal Caribe','Blue Jean','Mystic Blue','Emerald','Moss','Island Green','Crimson','Red','Brick','Wine','Berry','Terracotta','Yam','Burnt Orange','Paprika','Black','Pepper','Graphite','Espresso']);
 const UNIT_PRICE_CENTS = 2499;
 const SHIPPING_CENTS = 495;
 const TAX_CENTS = 0;
@@ -34,6 +35,7 @@ export default {
   let count=0;
   for(const item of items){
    if(!PRODUCTS.has(item.name)||!SIZES.has(item.size)||!Number.isInteger(item.quantity)||item.quantity<1||item.quantity>10) return json({error:'Invalid item'},400);
+   if(item.color!==undefined&&(typeof item.color!=='string'||!COLORS.has(item.color))) return json({error:'Invalid item'},400);
    count+=item.quantity;
   }
   if(count>20) return json({error:'Cart too large'},400);
@@ -50,7 +52,7 @@ export default {
   const amount=merchandiseCents+SHIPPING_CENTS+TAX_CENTS;
   const result=await fetch('https://connect.squareup.com/v2/payments',{
    method:'POST',headers:{'Authorization':'Bearer '+env.SQUARE_ACCESS_TOKEN,'Content-Type':'application/json','Square-Version':'2026-09-16'},
-   body:JSON.stringify({source_id:body.sourceId,idempotency_key:body.idempotencyKey,location_id:env.SQUARE_LOCATION_ID,amount_money:{amount,currency:'USD'},autocomplete:true,buyer_email_address:buyer.email,note:'Heartside Stitch: '+items.map(i=>i.quantity+'x '+i.name+' '+i.size).join('; ').slice(0,400)})
+   body:JSON.stringify({source_id:body.sourceId,idempotency_key:body.idempotencyKey,location_id:env.SQUARE_LOCATION_ID,amount_money:{amount,currency:'USD'},autocomplete:true,buyer_email_address:buyer.email,note:'Heartside Stitch: '+items.map(i=>i.quantity+'x '+i.name+' '+i.size+(i.color?' '+i.color:'')).join('; ').slice(0,400)})
   });
   const response=await result.json().catch(function(){return{}});
   if(!result.ok) return json({error:'Square payment failed',details:(response.errors||[]).map(e=>({code:e.code,category:e.category,field:e.field||null,detail:typeof e.detail==='string'?e.detail.slice(0,300).replace(/(?:Bearer\s+)?(?:EAAA|sq0atp-|cnon:)[^\s,;]+/gi,'[redacted]'):null}))},502);
