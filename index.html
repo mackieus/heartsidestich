@@ -22,6 +22,10 @@ h1{font-size:clamp(54px,6.3vw,89px);line-height:1.02;font-weight:500}
 .hs-cart-dialog{background:#fff;border-radius:16px;padding:25px;width:min(460px,100%);max-height:85vh;overflow:auto}
 .hs-cart-row{display:flex;justify-content:space-between;gap:12px;padding:12px 0;border-bottom:1px solid #ddd}
 .hs-size{padding:9px;border:1px solid #aaa;border-radius:8px;margin:8px 8px 0 0}
+.hs-qty{display:inline-flex;align-items:center;gap:6px;flex-shrink:0}
+.hs-qty button{width:26px;height:26px;border:1px solid #aaa;border-radius:6px;background:#fff;font-size:15px;line-height:1;padding:0}
+.hs-qty button:disabled{opacity:.4;cursor:not-allowed}
+.hs-qty .hs-qty-count{min-width:18px;text-align:center;font-weight:700}
 </style><style>.wholesale-new{align-items:start;gap:65px}.wholesale-perks{display:flex;flex-direction:column;gap:13px;margin:25px 0;color:#fff;font-size:14px}.contact-direct{font-size:13px!important}.contact-direct a{text-decoration:underline;text-underline-offset:4px;color:#fff}.wholesale-form{background:#fff;color:#142b50;border-top:5px solid #bf3c42;padding:30px;box-shadow:0 15px 40px #09182b44}.form-heading{display:flex;justify-content:space-between;align-items:center;font:700 28px Georgia,serif;margin-bottom:23px}.form-heading span{color:#bf3c42}.wholesale-form label{display:block;font-size:12px;font-weight:700;letter-spacing:.02em;margin-bottom:17px}.wholesale-form input,.wholesale-form select,.wholesale-form textarea{display:block;width:100%;margin-top:8px;border:1px solid #cdd5df;border-radius:2px;background:#fff;padding:12px;color:#142b50;font:14px Arial,sans-serif;min-width:0}.wholesale-form input:focus,.wholesale-form select:focus,.wholesale-form textarea:focus{outline:2px solid #bf3c42;outline-offset:1px}.form-pair{display:grid;grid-template-columns:1fr 1fr;gap:13px}.optional{font-weight:400;color:#667}.form-submit{background:#bf3c42;color:#fff;border:0;padding:16px 20px;width:100%;font-weight:800;letter-spacing:.06em;text-transform:uppercase}.form-submit:hover{background:#9f3036}.wholesale .form-disclaimer{color:#566276;font-size:11px;line-height:1.6;margin:12px 0 0}@media(max-width:540px){.wholesale-form{padding:22px}.form-pair{grid-template-columns:1fr;gap:0}.wholesale-new{gap:30px}}</style><style>
 .product-art{cursor:pointer}.product-art:focus-visible{outline:3px solid var(--red);outline-offset:-3px}.product-info .view-detail{display:block;margin:12px 0;color:var(--navy);background:none;border:0;padding:0;font-size:12px;font-weight:800;text-decoration:underline;cursor:pointer}
 .product-modal{position:fixed;inset:0;background:#111b2bd9;z-index:100;display:none;align-items:center;justify-content:center;padding:18px}.product-modal.open{display:flex}.modal-panel{background:#fff;width:min(950px,100%);max-height:94vh;overflow:auto;position:relative;border-radius:5px;padding:25px}.modal-close{position:absolute;right:14px;top:10px;font-size:30px;background:none;border:0;z-index:2}.modal-layout{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(220px,.8fr);gap:25px}.modal-photo{width:100%;aspect-ratio:1.1;object-fit:contain;background:#f4f3f0}.modal-photo-wrap{position:relative}.gallery-arrow{position:absolute;top:50%;transform:translateY(-50%);background:#fffE;border:1px solid #ddd;border-radius:50%;width:40px;height:40px;font-size:26px}.gallery-prev{left:8px}.gallery-next{right:8px}.gallery-thumbs{display:flex;gap:9px;margin-top:10px;flex-wrap:wrap}.gallery-thumbs button{width:75px;height:75px;padding:2px;background:white;border:2px solid transparent;cursor:pointer}.gallery-thumbs button.active{border-color:var(--red)}.gallery-thumbs img{width:100%;height:100%;object-fit:cover}.modal-info h2{font-size:29px;color:var(--navy);margin:18px 0 8px}.modal-price{font-size:23px;font-weight:800}.modal-info p{line-height:1.6;color:#5d6775}.modal-info .pill{display:inline-block;margin-top:12px}
@@ -211,16 +215,40 @@ if(Date.now()-last>7*86400000)setTimeout(function(){modal.classList.add('visible
 })();
 </script>
 <div class="hs-cart-panel" id="hs-cart-panel" role="dialog" aria-modal="true" aria-label="Your cart">
- <div class="hs-cart-dialog"><button type="button" onclick="hsToggleCart(false)" style="float:right;border:0;background:none;font-size:25px" aria-label="Close cart">×</button><h2>Your Cart</h2><div id="hs-cart-items"></div><p id="hs-cart-total"></p><p style="font-size:13px;color:#555">Secure Square checkout — $4.95 flat shipping, no sales tax.</p><button class="hs-cart-btn" id="hs-checkout-placeholder" type="button" disabled style="opacity:.55;cursor:not-allowed">Checkout coming soon</button><section id="hs-sandbox-checkout" hidden><h3>Square Sandbox Test Checkout</h3><p style="font-size:13px">TEST ONLY — no real charges or orders. Merchandise subtotal excludes shipping and tax.</p><form id="hs-shipping-form" style="display:grid;gap:8px;margin:14px 0"><label>Full name <input name="fullName" autocomplete="name" required maxlength="100" style="width:100%;padding:9px"></label><label>Email <input name="email" type="email" autocomplete="email" required maxlength="254" style="width:100%;padding:9px"></label><label>Street address <input name="address1" autocomplete="shipping address-line1" required maxlength="120" style="width:100%;padding:9px"></label><label>Apartment / suite (optional) <input name="address2" autocomplete="shipping address-line2" maxlength="120" style="width:100%;padding:9px"></label><label>City <input name="city" autocomplete="shipping address-level2" required maxlength="80" style="width:100%;padding:9px"></label><label>State <input name="state" autocomplete="shipping address-level1" required maxlength="2" minlength="2" placeholder="NC" style="width:100%;padding:9px"></label><label>ZIP code <input name="postalCode" autocomplete="shipping postal-code" required pattern="[0-9]{5}(-[0-9]{4})?" placeholder="27601" style="width:100%;padding:9px"></label><p style="font-size:12px">Sandbox preview only. Shipping rates, sales tax, and order storage are not yet configured. Do not enter real customer information.</p></form><div id="hs-sandbox-breakdown" style="margin:12px 0;font-weight:600" aria-live="polite"></div><div id="hs-square-card"></div><button class="hs-cart-btn" id="hs-sandbox-pay" type="button">Run Sandbox Payment</button><p id="hs-sandbox-status" role="status"></p></section><section id="hs-production-checkout" hidden><h3>Square Checkout</h3><p style="font-size:13px">$24.99 per shirt. Flat shipping: $4.95 per order. No sales tax for now.</p><form id="hs-production-shipping-form" style="display:grid;gap:8px;margin:14px 0"><label>Full name <input name="fullName" autocomplete="name" required maxlength="100" style="width:100%;padding:9px"></label><label>Email <input name="email" type="email" autocomplete="email" required maxlength="254" style="width:100%;padding:9px"></label><label>Street address <input name="address1" autocomplete="shipping address-line1" required maxlength="120" style="width:100%;padding:9px"></label><label>Apartment / suite (optional) <input name="address2" autocomplete="shipping address-line2" maxlength="120" style="width:100%;padding:9px"></label><label>City <input name="city" autocomplete="shipping address-level2" required maxlength="80" style="width:100%;padding:9px"></label><label>State <input name="state" autocomplete="shipping address-level1" required maxlength="2" minlength="2" placeholder="NC" style="width:100%;padding:9px"></label><label>ZIP code <input name="postalCode" autocomplete="shipping postal-code" required pattern="[0-9]{5}(-[0-9]{4})?" placeholder="27601" style="width:100%;padding:9px"></label></form><div id="hs-production-breakdown" style="margin:12px 0;font-weight:600" aria-live="polite"></div><div id="hs-production-card"></div><button class="hs-cart-btn" id="hs-production-pay" type="button">Pay securely</button><p id="hs-production-status" role="status"></p></section></div>
+ <div class="hs-cart-dialog"><button type="button" onclick="hsToggleCart(false)" style="float:right;border:0;background:none;font-size:25px" aria-label="Close cart">×</button><h2>Your Cart</h2><div id="hs-cart-items"></div><p id="hs-cart-total"></p><p style="font-size:13px;color:#555">Secure Square checkout — $4.95 flat shipping, no sales tax.</p><button class="hs-cart-btn" id="hs-checkout-placeholder" type="button" disabled style="opacity:.55;cursor:not-allowed">Checkout coming soon</button><section id="hs-sandbox-checkout" hidden><h3>Square Sandbox Test Checkout</h3><p style="font-size:13px">TEST ONLY — no real charges or orders. Merchandise subtotal excludes shipping and tax.</p><form id="hs-shipping-form" style="display:grid;gap:8px;margin:14px 0"><label>Full name <input name="fullName" autocomplete="name" required maxlength="100" style="width:100%;padding:9px"></label><label>Email <input name="email" type="email" autocomplete="email" required maxlength="254" style="width:100%;padding:9px"></label><label>Street address <input name="address1" autocomplete="shipping address-line1" required maxlength="120" style="width:100%;padding:9px"></label><label>Apartment / suite (optional) <input name="address2" autocomplete="shipping address-line2" maxlength="120" style="width:100%;padding:9px"></label><label>City <input name="city" autocomplete="shipping address-level2" required maxlength="80" style="width:100%;padding:9px"></label><label>State <input name="state" autocomplete="shipping address-level1" required maxlength="2" minlength="2" placeholder="NC" style="width:100%;padding:9px"></label><label>ZIP code <input name="postalCode" autocomplete="shipping postal-code" required pattern="[0-9]{5}(-[0-9]{4})?" placeholder="27601" style="width:100%;padding:9px"></label><p style="font-size:12px">Sandbox preview only. Shipping rates, sales tax, and order storage are not yet configured. Do not enter real customer information.</p></form><div id="hs-sandbox-breakdown" style="margin:12px 0;font-weight:600" aria-live="polite"></div><div id="hs-square-card"></div><button class="hs-cart-btn" id="hs-sandbox-pay" type="button">Run Sandbox Payment</button><p id="hs-sandbox-status" role="status"></p></section><section id="hs-production-checkout" hidden><h3>Square Checkout</h3><p style="font-size:13px">$24.99 per shirt. Flat shipping: $4.95 per order. No sales tax for now.</p><div id="hs-production-form-area"><form id="hs-production-shipping-form" style="display:grid;gap:8px;margin:14px 0"><label>Full name <input name="fullName" autocomplete="name" required maxlength="100" style="width:100%;padding:9px"></label><label>Email <input name="email" type="email" autocomplete="email" required maxlength="254" style="width:100%;padding:9px"></label><label>Street address <input name="address1" autocomplete="shipping address-line1" required maxlength="120" style="width:100%;padding:9px"></label><label>Apartment / suite (optional) <input name="address2" autocomplete="shipping address-line2" maxlength="120" style="width:100%;padding:9px"></label><label>City <input name="city" autocomplete="shipping address-level2" required maxlength="80" style="width:100%;padding:9px"></label><label>State <input name="state" autocomplete="shipping address-level1" required maxlength="2" minlength="2" placeholder="NC" style="width:100%;padding:9px"></label><label>ZIP code <input name="postalCode" autocomplete="shipping postal-code" required pattern="[0-9]{5}(-[0-9]{4})?" placeholder="27601" style="width:100%;padding:9px"></label></form><div id="hs-production-breakdown" style="margin:12px 0;font-weight:600" aria-live="polite"></div><div id="hs-wallet-buttons" style="display:none;gap:8px;margin:12px 0"><button id="hs-apple-pay-button" type="button" hidden style="background:#000;color:#fff;border:0;border-radius:6px;padding:12px;font-size:16px;font-weight:600"> Pay</button><div id="hs-google-pay-button" hidden></div></div><div id="hs-production-card"></div><button class="hs-cart-btn" id="hs-production-pay" type="button">Pay securely</button></div><div id="hs-production-confirmation" hidden><h3>Order confirmed ✓</h3><p id="hs-confirmation-payment" style="font-weight:700"></p><ul id="hs-confirmation-items" style="line-height:1.7;padding-left:20px"></ul><p id="hs-confirmation-total" style="font-weight:700"></p><p id="hs-confirmation-email"></p><p><strong>Made to order — ships in 7–10 days.</strong></p><button class="hs-cart-btn" id="hs-confirmation-continue" type="button">Continue shopping</button></div><p id="hs-production-status" role="status"></p></section></div>
 </div>
 <button id="hs-cart-bar" class="hs-cart-bar" type="button" onclick="hsToggleCart(true)">Cart (0)</button>
 <script>
 const hsCart=[];
 function hsAddToCart(name,size,color){if(!size){alert('Please select a size.');return}const item={name,size,price:24.99};if(color)item.color=color;hsCart.push(item);hsRenderCart();hsToggleCart(true)}
-function hsToggleCart(open){document.getElementById('hs-cart-panel').classList.toggle('open',open)}
-function hsUpdateSandboxBreakdown(){const el=document.getElementById('hs-sandbox-breakdown');if(el){const subtotal=hsCart.length*24.99;el.textContent='Shirts: $'+subtotal.toFixed(2)+' + Flat shipping: $5.99 = Sandbox total: $'+(subtotal+5.99).toFixed(2)+' (tax not included)';}}
-function hsUpdateProductionBreakdown(){const el=document.getElementById('hs-production-breakdown');if(el){const subtotal=hsCart.length*24.99;el.textContent='Shirts: $'+subtotal.toFixed(2)+' + Flat shipping: $4.95 = Total: $'+(subtotal+4.95).toFixed(2);}}
-function hsRenderCart(){hsUpdateSandboxBreakdown();hsUpdateProductionBreakdown();document.getElementById('hs-cart-bar').textContent='Cart ('+hsCart.length+')';const wrap=document.getElementById('hs-cart-items');wrap.replaceChildren();hsCart.forEach((item,i)=>{const row=document.createElement('div');row.className='hs-cart-row';const label=document.createElement('span');label.textContent=item.name+' — '+item.size+(item.color?' — '+item.color:'')+' — $24.99';const remove=document.createElement('button');remove.type='button';remove.textContent='Remove';remove.onclick=()=>{hsCart.splice(i,1);hsRenderCart()};row.append(label,remove);wrap.append(row)});document.getElementById('hs-cart-total').textContent='Subtotal: $'+(hsCart.length*24.99).toFixed(2)}
+function hsToggleCart(open){if(open&&hsCart.length&&typeof hsResetProductionCheckout==='function')hsResetProductionCheckout();document.getElementById('hs-cart-panel').classList.toggle('open',open)}
+function hsCartUnitCount(){return hsCart.length}
+function hsGroupCart(){const groups=[],byKey=new Map();for(const item of hsCart){const key=item.name+'|'+item.size+'|'+(item.color||'');let g=byKey.get(key);if(!g){g={name:item.name,size:item.size,color:item.color,quantity:0};byKey.set(key,g);groups.push(g)}g.quantity++}return groups}
+function hsRemoveOneFromCart(g){const i=hsCart.findIndex(it=>it.name===g.name&&it.size===g.size&&(it.color||'')===(g.color||''));if(i>=0)hsCart.splice(i,1)}
+function hsRemoveGroupFromCart(g){for(let i=hsCart.length-1;i>=0;i--){const it=hsCart[i];if(it.name===g.name&&it.size===g.size&&(it.color||'')===(g.color||''))hsCart.splice(i,1)}}
+function hsUpdateSandboxBreakdown(){const el=document.getElementById('hs-sandbox-breakdown');if(el){const subtotal=hsCartUnitCount()*24.99;el.textContent='Shirts: $'+subtotal.toFixed(2)+' + Flat shipping: $5.99 = Sandbox total: $'+(subtotal+5.99).toFixed(2)+' (tax not included)';}}
+function hsUpdateProductionBreakdown(){const el=document.getElementById('hs-production-breakdown');if(el){const subtotal=hsCartUnitCount()*24.99;el.textContent='Shirts: $'+subtotal.toFixed(2)+' + Flat shipping: $4.95 = Total: $'+(subtotal+4.95).toFixed(2);}}
+function hsRenderCart(){
+  hsUpdateSandboxBreakdown();hsUpdateProductionBreakdown();
+  document.getElementById('hs-cart-bar').textContent='Cart ('+hsCartUnitCount()+')';
+  const wrap=document.getElementById('hs-cart-items');wrap.replaceChildren();
+  hsGroupCart().forEach(g=>{
+    const row=document.createElement('div');row.className='hs-cart-row';
+    const label=document.createElement('span');label.textContent=g.name+' — '+g.size+(g.color?' — '+g.color:'')+' — $24.99 each';
+    const qty=document.createElement('span');qty.className='hs-qty';
+    const minus=document.createElement('button');minus.type='button';minus.textContent='−';minus.setAttribute('aria-label','Decrease quantity');minus.disabled=g.quantity<=1;
+    minus.onclick=()=>{hsRemoveOneFromCart(g);hsRenderCart()};
+    const count=document.createElement('span');count.className='hs-qty-count';count.textContent=g.quantity;
+    const plus=document.createElement('button');plus.type='button';plus.textContent='+';plus.setAttribute('aria-label','Increase quantity');plus.disabled=g.quantity>=10;
+    plus.onclick=()=>{hsCart.push({name:g.name,size:g.size,price:24.99,...(g.color?{color:g.color}:{})});hsRenderCart()};
+    const remove=document.createElement('button');remove.type='button';remove.textContent='Remove';
+    remove.onclick=()=>{hsRemoveGroupFromCart(g);hsRenderCart()};
+    qty.append(minus,count,plus);
+    row.append(label,qty,remove);wrap.append(row);
+  });
+  document.getElementById('hs-cart-total').textContent='Subtotal: $'+(hsCartUnitCount()*24.99).toFixed(2);
+  if(typeof hsSetupWallets==='function')hsSetupWallets();
+}
 function hsAttachSelectors(){document.querySelectorAll('.product-card').forEach(()=>{});const modal=document.querySelector('.modal-info');if(modal&&!document.getElementById('hs-size')){const selector=document.createElement('select');selector.id='hs-size';selector.className='hs-size';selector.setAttribute('aria-label','Select shirt size');selector.innerHTML='<option value="">Select size</option><option>S</option><option>M</option><option>L</option>';const colorWrap=document.createElement('div');colorWrap.id='hs-color-wrap';colorWrap.style.display='none';const colorNote=document.createElement('p');colorNote.style.cssText='font-size:12px;color:#5d6775;margin:10px 0 0';colorNote.id='hs-color-note';colorNote.textContent='Shown in True Navy — choose your shirt color below.';const colorSel=document.createElement('select');colorSel.id='hs-color';colorSel.className='hs-size';colorSel.setAttribute('aria-label','Select shirt color');colorWrap.append(colorNote,colorSel);const add=document.createElement('button');add.className='hs-cart-btn';add.type='button';add.textContent='Add to cart';add.onclick=()=>{if(!activeProduct)return;if(!selector.value){alert('Please select a size.');return}hsAddToCart(activeProduct.name,selector.value,(activeProduct.colors&&activeProduct.colors.length)?(colorSel.value||(activeProduct.defaultColor||'True Navy')):undefined)};const order=document.getElementById('modal-order');order.parentNode.insertBefore(selector,order);order.parentNode.insertBefore(colorWrap,order);order.parentNode.insertBefore(add,order);order.style.display='block';order.style.marginTop='12px';const observer=new MutationObserver(()=>{selector.value='';if(colorSel)colorSel.value=(activeProduct&&activeProduct.defaultColor)||'True Navy'});observer.observe(document.getElementById('modal-title'),{childList:true})}}
 if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',hsAttachSelectors);else hsAttachSelectors();
 </script>
@@ -285,6 +313,71 @@ const HS_PRODUCTION_LOCATION_ID='LPCV122D2Z4HK';
 const HS_PRODUCTION_WORKER='https://heartside-square-production.heartsidestitch.workers.dev';
 const HS_PRODUCTION_SHIPPING_CENTS=495;
 let hsProductionCard=null;
+let hsProductionPayments=null,hsApplePay=null,hsGooglePay=null,hsWalletTotal='',hsWalletBusy=false,hsWalletDirty=false;
+function hsGroupedItems(){const counts=new Map();for(const item of hsCart){const key=item.name+'|'+item.size+'|'+(item.color||'');counts.set(key,(counts.get(key)||0)+1)}return [...counts].map(([key,quantity])=>{const [name,size,color]=key.split('|');const it={name,size,quantity};if(color)it.color=color;return it})}
+function hsPaymentErrorText(e){const msg=e.message||'';return (msg.includes('Failed to fetch')||msg.includes('Load failed')||e.name==='TypeError')?('Payment could not be confirmed — please check Square and your bank before trying again. Do not retry yet: a charge may have gone through even though no confirmation was received. ('+msg+')'):('Payment failed: '+msg)}
+async function hsPostProductionPayment(sourceId){
+  const shippingForm=document.getElementById('hs-production-shipping-form');
+  const buyer=Object.fromEntries(new FormData(shippingForm).entries());
+  const items=hsGroupedItems();
+  const response=await fetch(HS_PRODUCTION_WORKER+'/api/payment',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({sourceId,idempotencyKey:crypto.randomUUID(),items,buyer})});
+  const data=await response.json();
+  if(!response.ok)throw Error(data.error||'Payment failed');
+  hsShowOrderConfirmation(data,items,buyer);
+}
+function hsShowOrderConfirmation(data,items,buyer){
+  document.getElementById('hs-confirmation-payment').textContent='Payment ID: '+data.paymentId;
+  const ul=document.getElementById('hs-confirmation-items');ul.replaceChildren();
+  items.forEach(it=>{const li=document.createElement('li');li.textContent=it.quantity+' × '+it.name+' — '+it.size+(it.color?' — '+it.color:'');ul.append(li)});
+  document.getElementById('hs-confirmation-total').textContent='Total paid: $'+(data.amountCents/100).toFixed(2);
+  document.getElementById('hs-confirmation-email').textContent='A confirmation email was sent to '+buyer.email+'.';
+  document.getElementById('hs-production-form-area').hidden=true;
+  document.getElementById('hs-production-confirmation').hidden=false;
+  document.getElementById('hs-production-status').textContent='';
+  hsCart.length=0;hsRenderCart();
+}
+function hsResetProductionCheckout(){
+  const formArea=document.getElementById('hs-production-form-area');
+  const conf=document.getElementById('hs-production-confirmation');
+  const status=document.getElementById('hs-production-status');
+  if(formArea)formArea.hidden=false;
+  if(conf)conf.hidden=true;
+  if(status)status.textContent='';
+}
+async function hsSetupWallets(){
+  if(!hsProductionPayments)return;
+  const wrap=document.getElementById('hs-wallet-buttons');
+  const apBtn=document.getElementById('hs-apple-pay-button');
+  const gpWrap=document.getElementById('hs-google-pay-button');
+  if(!hsCart.length){hsApplePay=null;hsGooglePay=null;hsWalletTotal='';if(wrap)wrap.style.display='none';if(apBtn)apBtn.hidden=true;if(gpWrap)gpWrap.hidden=true;return}
+  const total=(hsCartUnitCount()*24.99+HS_PRODUCTION_SHIPPING_CENTS/100).toFixed(2);
+  if(total===hsWalletTotal&&!hsWalletDirty)return;
+  if(hsWalletBusy){hsWalletDirty=true;return}
+  hsWalletBusy=true;hsWalletDirty=false;
+  try{
+    const req=hsProductionPayments.paymentRequest({countryCode:'US',currencyCode:'USD',total:{amount:total,label:'Heartside Stitch'}});
+    let showApple=false,showGoogle=false;
+    try{
+      if(!(window.ApplePaySession&&window.ApplePaySession.canMakePayments()))throw Error('Apple Pay not available on this device or browser');
+      hsApplePay=await hsProductionPayments.applePay(req);
+      showApple=true;
+    }catch(e){hsApplePay=null}
+    try{
+      hsGooglePay=await hsProductionPayments.googlePay(req);
+      gpWrap.replaceChildren();
+      await hsGooglePay.attach('#hs-google-pay-button');
+      showGoogle=true;
+    }catch(e){hsGooglePay=null}
+    if(!hsCart.length){showApple=false;showGoogle=false}
+    apBtn.hidden=!showApple;
+    gpWrap.hidden=!showGoogle;
+    wrap.style.display=(showApple||showGoogle)?'grid':'none';
+    hsWalletTotal=total;
+  }finally{
+    hsWalletBusy=false;
+    if(hsWalletDirty){hsWalletDirty=false;hsSetupWallets()}
+  }
+}
 async function hsInitializeProduction(){
   const section=document.getElementById('hs-production-checkout');
   const placeholder=document.getElementById('hs-checkout-placeholder');
@@ -296,10 +389,11 @@ async function hsInitializeProduction(){
   section.hidden=false;placeholder.hidden=true;hsUpdateProductionBreakdown();
   try{
     if(!window.Square)throw Error('Square production SDK did not load');
-    const payments=window.Square.payments(HS_PRODUCTION_APP_ID,HS_PRODUCTION_LOCATION_ID);
-    hsProductionCard=await payments.card();
+    hsProductionPayments=window.Square.payments(HS_PRODUCTION_APP_ID,HS_PRODUCTION_LOCATION_ID);
+    hsProductionCard=await hsProductionPayments.card();
     await hsProductionCard.attach('#hs-production-card');
   }catch(e){status.textContent='Production card form unavailable: '+e.message;document.getElementById('hs-production-pay').disabled=true}
+  hsSetupWallets();
 }
 function hsLoadProductionSdk(){
   return new Promise((resolve,reject)=>{
@@ -318,17 +412,34 @@ document.addEventListener('DOMContentLoaded',()=>{
     try{
       const result=await hsProductionCard.tokenize();
       if(result.status!=='OK')throw Error('Card tokenization failed: '+result.status);
-      const counts=new Map();
-      for(const item of hsCart){const key=item.name+'|'+item.size+'|'+(item.color||'');counts.set(key,(counts.get(key)||0)+1)}
-      const items=[...counts].map(([key,quantity])=>{const [name,size,color]=key.split('|');const it={name,size,quantity};if(color)it.color=color;return it});
-      const buyer=Object.fromEntries(new FormData(shippingForm).entries());
-      const response=await fetch(HS_PRODUCTION_WORKER+'/api/payment',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({sourceId:result.token,idempotencyKey:crypto.randomUUID(),items,buyer})});
-      const data=await response.json();
-      if(!response.ok)throw Error(data.error||'Payment failed');
-      status.textContent='Thank you! Payment '+data.status+' — $'+(data.amountCents/100).toFixed(2)+' — ID: '+data.paymentId+'. A Square receipt has been emailed to '+buyer.email+'.';
-      hsCart.length=0;hsRenderCart();
-    }catch(e){const msg=e.message||'';status.textContent=(msg.includes('Failed to fetch')||msg.includes('Load failed')||e.name==='TypeError')?('Payment could not be confirmed — please check Square and your bank before trying again. Do not retry yet: a charge may have gone through even though no confirmation was received. ('+msg+')'):'Payment failed: '+msg}finally{button.disabled=false}
+      await hsPostProductionPayment(result.token);
+    }catch(e){status.textContent=hsPaymentErrorText(e)}finally{button.disabled=false}
   });
+  document.getElementById('hs-apple-pay-button').addEventListener('click',async(event)=>{
+    event.preventDefault();
+    const button=document.getElementById('hs-apple-pay-button'),status=document.getElementById('hs-production-status');
+    if(!hsApplePay||!hsCart.length){status.textContent='Add at least one shirt to your cart first.';return}
+    const shippingForm=document.getElementById('hs-production-shipping-form');if(!shippingForm.reportValidity()){status.textContent='Complete the shipping details to continue.';return}
+    button.disabled=true;status.textContent='Processing payment…';
+    try{
+      const result=await hsApplePay.tokenize();
+      if(result.status!=='OK')throw Error('Apple Pay tokenization failed: '+result.status);
+      await hsPostProductionPayment(result.token);
+    }catch(e){status.textContent=hsPaymentErrorText(e)}finally{button.disabled=false}
+  });
+  document.getElementById('hs-google-pay-button').addEventListener('click',async(event)=>{
+    event.preventDefault();
+    const status=document.getElementById('hs-production-status');
+    if(!hsGooglePay||!hsCart.length){status.textContent='Add at least one shirt to your cart first.';return}
+    const shippingForm=document.getElementById('hs-production-shipping-form');if(!shippingForm.reportValidity()){status.textContent='Complete the shipping details to continue.';return}
+    status.textContent='Processing payment…';
+    try{
+      const result=await hsGooglePay.tokenize();
+      if(result.status!=='OK')throw Error('Google Pay tokenization failed: '+result.status);
+      await hsPostProductionPayment(result.token);
+    }catch(e){status.textContent=hsPaymentErrorText(e)}
+  });
+  document.getElementById('hs-confirmation-continue').addEventListener('click',()=>{hsResetProductionCheckout();hsToggleCart(false)});
 });
 </script>
 </body></html>
