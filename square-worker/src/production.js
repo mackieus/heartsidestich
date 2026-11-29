@@ -2,15 +2,18 @@
 // Do NOT deploy this with sandbox credentials, and do NOT paste tokens
 // into this file, the frontend, or chat. Set SQUARE_ACCESS_TOKEN as a
 // Cloudflare Worker secret, and SQUARE_LOCATION_ID as a variable/secret.
-// Launch scope: $24.99 tees, sizes S/M/L/XL, $4.95 flat shipping per order,
+// Launch scope: $24.99 tees and $48.99 crewnecks (53 icon/city designs;
+// outlines are tee-only), sizes S/M/L/XL, $4.95 flat shipping per order,
 // no sales tax, email via Square receipts + seller notifications and an
 // optional EMAIL_WEBHOOK_URL order-summary hook. Database order storage
 // is deferred; the returned orderRecord is structured so it can be saved
 // to Cloudflare D1 later without changing the frontend.
 const PRODUCTS = new Set(['North Carolina Cardinal Embroidered Tee','Raleigh Acorn Embroidered Tee','Outer Banks Lighthouse Embroidered Tee','Durham Bull Embroidered Tee','New York Statue of Liberty Embroidered Tee','Maryland Blue Crab Embroidered Tee','Georgia Peach Embroidered Tee','Alabama Yellowhammer Tee','Alaska Grizzly Bear Tee','Arizona Saguaro Cactus Tee','Arkansas Diamond Tee','California Golden Poppy Tee','Colorado Rocky Mountain Tee','Connecticut Charter Oak Tee','Delaware Blue Hen Tee','Florida Orange Tee','Hawaii Hibiscus Tee','Idaho Potato Tee','Illinois Bean Tee','Indiana Checkered Flag Tee','Iowa Corn Tee','Kansas Sunflower Tee','Kentucky Racing Horse Tee','Louisiana Fleur-de-lis Tee','Maine Lobster Tee','Massachusetts Codfish Tee','Michigan Great Lakes Tee','Minnesota Loon Tee','Mississippi Magnolia Tee','Missouri Gateway Arch Tee','Montana Bison Tee','Nebraska Sandhill Crane Tee','Nevada Silver Star Tee','New Hampshire Old Man Tee','New Jersey Goldfinch Tee','New Mexico Zia Sun Tee','North Dakota Wheat Sheaf Tee','Ohio Buckeye Tee','Oklahoma Oil Rig Tee','Oregon Douglas Fir Tee','Pennsylvania Liberty Bell Tee','Rhode Island Anchor Tee','South Carolina Palmetto Tee','South Dakota Rushmore Tee','Tennessee Guitar Tee','Texas Longhorn Tee','Utah Beehive Tee','Vermont Maple Leaf Tee','Virginia Dogwood Tee','Washington Rainier Tee','West Virginia Ridge Tee','Wisconsin Cheese Tee','Wyoming Bucking Horse Tee','Alabama State Outline Embroidered Tee','Alaska State Outline Embroidered Tee','Arizona State Outline Embroidered Tee','Arkansas State Outline Embroidered Tee','California State Outline Embroidered Tee','Colorado State Outline Embroidered Tee','Connecticut State Outline Embroidered Tee','Delaware State Outline Embroidered Tee','Florida State Outline Embroidered Tee','Georgia State Outline Embroidered Tee','Hawaii State Outline Embroidered Tee','Idaho State Outline Embroidered Tee','Illinois State Outline Embroidered Tee','Indiana State Outline Embroidered Tee','Iowa State Outline Embroidered Tee','Kansas State Outline Embroidered Tee','Kentucky State Outline Embroidered Tee','Louisiana State Outline Embroidered Tee','Maine State Outline Embroidered Tee','Maryland State Outline Embroidered Tee','Massachusetts State Outline Embroidered Tee','Michigan State Outline Embroidered Tee','Minnesota State Outline Embroidered Tee','Mississippi State Outline Embroidered Tee','Missouri State Outline Embroidered Tee','Montana State Outline Embroidered Tee','Nebraska State Outline Embroidered Tee','Nevada State Outline Embroidered Tee','New Hampshire State Outline Embroidered Tee','New Jersey State Outline Embroidered Tee','New Mexico State Outline Embroidered Tee','New York State Outline Embroidered Tee','North Carolina State Outline Embroidered Tee','North Dakota State Outline Embroidered Tee','Ohio State Outline Embroidered Tee','Oklahoma State Outline Embroidered Tee','Oregon State Outline Embroidered Tee','Pennsylvania State Outline Embroidered Tee','Rhode Island State Outline Embroidered Tee','South Carolina State Outline Embroidered Tee','South Dakota State Outline Embroidered Tee','Tennessee State Outline Embroidered Tee','Texas State Outline Embroidered Tee','Utah State Outline Embroidered Tee','Vermont State Outline Embroidered Tee','Virginia State Outline Embroidered Tee','Washington State Outline Embroidered Tee','West Virginia State Outline Embroidered Tee','Wisconsin State Outline Embroidered Tee','Wyoming State Outline Embroidered Tee']);
+const CREWNECK_PRODUCTS = new Set([...PRODUCTS].filter(n=>!n.includes('State Outline')));
 const SIZES = new Set(['S','M','L','XL']);
 const COLORS = new Set(['True Navy','Midnight','Navy','Denim','Sapphire','Royal Caribe','Blue Jean','Mystic Blue','Emerald','Moss','Island Green','Crimson','Red','Brick','Wine','Berry','Terracotta','Yam','Burnt Orange','Paprika','Black','Pepper','Graphite','Espresso','Cream']);
 const UNIT_PRICE_CENTS = 2499;
+const CREWNECK_PRICE_CENTS = 4899;
 const SHIPPING_CENTS = 495;
 const TAX_CENTS = 0;
 const ALLOWED_ORIGINS = new Set(['https://heartsidestitch.com','https://www.heartsidestitch.com']);
@@ -36,6 +39,9 @@ export default {
   for(const item of items){
    if(!PRODUCTS.has(item.name)||!SIZES.has(item.size)||!Number.isInteger(item.quantity)||item.quantity<1||item.quantity>10) return json({error:'Invalid item'},400);
    if(item.color!==undefined&&(typeof item.color!=='string'||!COLORS.has(item.color))) return json({error:'Invalid item'},400);
+   const garment=(item.garment===undefined||item.garment===null)?'tee':item.garment;
+   if(garment!=='tee'&&garment!=='crewneck') return json({error:'Invalid item'},400);
+   if(garment==='crewneck'&&!CREWNECK_PRODUCTS.has(item.name)) return json({error:'Invalid item'},400);
    count+=item.quantity;
   }
   if(count>20) return json({error:'Cart too large'},400);
@@ -48,17 +54,18 @@ export default {
   if(typeof buyer.city!=='string'||buyer.city.trim().length<1||buyer.city.length>80) return json({error:'Invalid shipping city'},400);
   if(typeof buyer.state!=='string'||!/^[A-Za-z]{2}$/.test(buyer.state)) return json({error:'Invalid shipping state'},400);
   if(typeof buyer.postalCode!=='string'||!/^[0-9]{5}(-[0-9]{4})?$/.test(buyer.postalCode)) return json({error:'Invalid ZIP code'},400);
-  const merchandiseCents=count*UNIT_PRICE_CENTS;
+  const normalizedItems=items.map(i=>({...i,garment:i.garment==='crewneck'?'crewneck':'tee'}));
+  const merchandiseCents=normalizedItems.reduce((sum,i)=>sum+i.quantity*(i.garment==='crewneck'?CREWNECK_PRICE_CENTS:UNIT_PRICE_CENTS),0);
   const amount=merchandiseCents+SHIPPING_CENTS+TAX_CENTS;
   const result=await fetch('https://connect.squareup.com/v2/payments',{
    method:'POST',headers:{'Authorization':'Bearer '+env.SQUARE_ACCESS_TOKEN,'Content-Type':'application/json','Square-Version':'2026-09-16'},
-   body:JSON.stringify({source_id:body.sourceId,idempotency_key:body.idempotencyKey,location_id:env.SQUARE_LOCATION_ID,amount_money:{amount,currency:'USD'},autocomplete:true,buyer_email_address:buyer.email,note:'Heartside Stitch: '+items.map(i=>i.quantity+'x '+i.name+' '+i.size+(i.color?' '+i.color:'')).join('; ').slice(0,400)})
+   body:JSON.stringify({source_id:body.sourceId,idempotency_key:body.idempotencyKey,location_id:env.SQUARE_LOCATION_ID,amount_money:{amount,currency:'USD'},autocomplete:true,buyer_email_address:buyer.email,note:'Heartside Stitch: '+normalizedItems.map(i=>i.quantity+'x '+i.name+' '+i.size+(i.color?' '+i.color:'')+(i.garment==='crewneck'?' Crewneck':'')).join('; ').slice(0,400)})
   });
   const response=await result.json().catch(function(){return{}});
   if(!result.ok) return json({error:'Square payment failed',details:(response.errors||[]).map(e=>({code:e.code,category:e.category,field:e.field||null,detail:typeof e.detail==='string'?e.detail.slice(0,300).replace(/(?:Bearer\s+)?(?:EAAA|sq0atp-|cnon:)[^\s,;]+/gi,'[redacted]'):null}))},502);
   const payment=response.payment;
   if(!payment?.id || !payment?.status) return json({error:'Square returned an incomplete payment response'},502);
-  const orderRecord={id:crypto.randomUUID(),squarePaymentId:payment.id,environment:'production',paymentStatus:payment.status,fulfillmentStatus:'pending',items,merchandiseCents,shippingCents:SHIPPING_CENTS,taxCents:TAX_CENTS,totalCents:amount,buyer:{fullName:buyer.fullName,email:buyer.email,address1:buyer.address1,address2:buyer.address2||'',city:buyer.city,state:buyer.state.toUpperCase(),postalCode:buyer.postalCode},createdAt:new Date().toISOString()};
+  const orderRecord={id:crypto.randomUUID(),squarePaymentId:payment.id,environment:'production',paymentStatus:payment.status,fulfillmentStatus:'pending',items:normalizedItems,merchandiseCents,shippingCents:SHIPPING_CENTS,taxCents:TAX_CENTS,totalCents:amount,buyer:{fullName:buyer.fullName,email:buyer.email,address1:buyer.address1,address2:buyer.address2||'',city:buyer.city,state:buyer.state.toUpperCase(),postalCode:buyer.postalCode},createdAt:new Date().toISOString()};
   let emailStatus='not_configured';
   if(env.EMAIL_WEBHOOK_URL && payment.status==='COMPLETED'){
    try{
