@@ -56,7 +56,9 @@ export default {
   if(typeof buyer.postalCode!=='string'||!/^[0-9]{5}(-[0-9]{4})?$/.test(buyer.postalCode)) return json({error:'Invalid ZIP code'},400);
   const normalizedItems=items.map(i=>({...i,garment:i.garment==='crewneck'?'crewneck':'tee'}));
   const merchandiseCents=normalizedItems.reduce((sum,i)=>sum+i.quantity*(i.garment==='crewneck'?CREWNECK_PRICE_CENTS:UNIT_PRICE_CENTS),0);
-  const amount=merchandiseCents+SHIPPING_CENTS+TAX_CENTS;
+  const promoCode=typeof body.promoCode==='string'?body.promoCode.trim().toUpperCase():'';
+  const discountCents=promoCode==='HEART10'?Math.round(merchandiseCents*0.10):0;
+  const amount=merchandiseCents-discountCents+SHIPPING_CENTS+TAX_CENTS;
   const result=await fetch('https://connect.squareup.com/v2/payments',{
    method:'POST',headers:{'Authorization':'Bearer '+env.SQUARE_ACCESS_TOKEN,'Content-Type':'application/json','Square-Version':'2026-09-16'},
    body:JSON.stringify({source_id:body.sourceId,idempotency_key:body.idempotencyKey,location_id:env.SQUARE_LOCATION_ID,amount_money:{amount,currency:'USD'},autocomplete:true,buyer_email_address:buyer.email,note:'Heartside Stitch: '+normalizedItems.map(i=>i.quantity+'x '+i.name+' '+i.size+(i.color?' '+i.color:'')+(i.garment==='crewneck'?' Crewneck':'')).join('; ').slice(0,400)})
@@ -65,7 +67,7 @@ export default {
   if(!result.ok) return json({error:'Square payment failed',details:(response.errors||[]).map(e=>({code:e.code,category:e.category,field:e.field||null,detail:typeof e.detail==='string'?e.detail.slice(0,300).replace(/(?:Bearer\s+)?(?:EAAA|sq0atp-|cnon:)[^\s,;]+/gi,'[redacted]'):null}))},502);
   const payment=response.payment;
   if(!payment?.id || !payment?.status) return json({error:'Square returned an incomplete payment response'},502);
-  const orderRecord={id:crypto.randomUUID(),squarePaymentId:payment.id,environment:'production',paymentStatus:payment.status,fulfillmentStatus:'pending',items:normalizedItems,merchandiseCents,shippingCents:SHIPPING_CENTS,taxCents:TAX_CENTS,totalCents:amount,buyer:{fullName:buyer.fullName,email:buyer.email,address1:buyer.address1,address2:buyer.address2||'',city:buyer.city,state:buyer.state.toUpperCase(),postalCode:buyer.postalCode},createdAt:new Date().toISOString()};
+  const orderRecord={id:crypto.randomUUID(),squarePaymentId:payment.id,environment:'production',paymentStatus:payment.status,fulfillmentStatus:'pending',items:normalizedItems,merchandiseCents,discountCents,promoCode:discountCents?promoCode:null,shippingCents:SHIPPING_CENTS,taxCents:TAX_CENTS,totalCents:amount,buyer:{fullName:buyer.fullName,email:buyer.email,address1:buyer.address1,address2:buyer.address2||'',city:buyer.city,state:buyer.state.toUpperCase(),postalCode:buyer.postalCode},createdAt:new Date().toISOString()};
   let emailStatus='not_configured';
   if(env.EMAIL_WEBHOOK_URL && payment.status==='COMPLETED'){
    try{
@@ -73,6 +75,6 @@ export default {
     emailStatus=r.ok?'sent':'failed';
    }catch{emailStatus='failed'}
   }
-  return json({status:payment.status,paymentId:payment.id,amountCents:amount,merchandiseCents,shippingCents:SHIPPING_CENTS,taxCents:TAX_CENTS,environment:'production',orderRecord,emailStatus});
+  return json({status:payment.status,paymentId:payment.id,amountCents:amount,merchandiseCents,discountCents,promoCode:discountCents?promoCode:null,shippingCents:SHIPPING_CENTS,taxCents:TAX_CENTS,environment:'production',orderRecord,emailStatus});
  }
 };
