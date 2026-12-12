@@ -1284,7 +1284,7 @@
 <g:shipping><g:country>US</g:country><g:service>Standard</g:service><g:price>4.95 USD</g:price></g:shipping>
 </item>
 <item>
-<g:id>san-francisco-golden-gate-embroidered-crewneck-sweatshirt-s</g:id>
+<g:id>san-francisco-golden-gate-crew-s</g:id>
 <g:item_group_id>san-francisco-golden-gate-embroidered-crewneck-sweatshirt</g:item_group_id>
 <g:title>San Francisco Golden Gate Embroidered Crewneck Sweatshirt - Size S</g:title>
 <g:description>The Golden Gate — San Francisco's great bridge, painted International Orange and rising out of the bay fog since 1937. This one is a small orange bridge on navy, for the City by the Bay.</g:description>
@@ -1304,7 +1304,7 @@
 <g:shipping><g:country>US</g:country><g:service>Standard</g:service><g:price>4.95 USD</g:price></g:shipping>
 </item>
 <item>
-<g:id>san-francisco-golden-gate-embroidered-crewneck-sweatshirt-m</g:id>
+<g:id>san-francisco-golden-gate-crew-m</g:id>
 <g:item_group_id>san-francisco-golden-gate-embroidered-crewneck-sweatshirt</g:item_group_id>
 <g:title>San Francisco Golden Gate Embroidered Crewneck Sweatshirt - Size M</g:title>
 <g:description>The Golden Gate — San Francisco's great bridge, painted International Orange and rising out of the bay fog since 1937. This one is a small orange bridge on navy, for the City by the Bay.</g:description>
@@ -1324,7 +1324,7 @@
 <g:shipping><g:country>US</g:country><g:service>Standard</g:service><g:price>4.95 USD</g:price></g:shipping>
 </item>
 <item>
-<g:id>san-francisco-golden-gate-embroidered-crewneck-sweatshirt-l</g:id>
+<g:id>san-francisco-golden-gate-crew-l</g:id>
 <g:item_group_id>san-francisco-golden-gate-embroidered-crewneck-sweatshirt</g:item_group_id>
 <g:title>San Francisco Golden Gate Embroidered Crewneck Sweatshirt - Size L</g:title>
 <g:description>The Golden Gate — San Francisco's great bridge, painted International Orange and rising out of the bay fog since 1937. This one is a small orange bridge on navy, for the City by the Bay.</g:description>
@@ -1344,7 +1344,7 @@
 <g:shipping><g:country>US</g:country><g:service>Standard</g:service><g:price>4.95 USD</g:price></g:shipping>
 </item>
 <item>
-<g:id>san-francisco-golden-gate-embroidered-crewneck-sweatshirt-xl</g:id>
+<g:id>san-francisco-golden-gate-crew-xl</g:id>
 <g:item_group_id>san-francisco-golden-gate-embroidered-crewneck-sweatshirt</g:item_group_id>
 <g:title>San Francisco Golden Gate Embroidered Crewneck Sweatshirt - Size XL</g:title>
 <g:description>The Golden Gate — San Francisco's great bridge, painted International Orange and rising out of the bay fog since 1937. This one is a small orange bridge on navy, for the City by the Bay.</g:description>
@@ -4964,7 +4964,7 @@
 <g:shipping><g:country>US</g:country><g:service>Standard</g:service><g:price>4.95 USD</g:price></g:shipping>
 </item>
 <item>
-<g:id>maryland-blue-crab-embroidered-crewneck-sweatshirt-s</g:id>
+<g:id>maryland-blue-crab-crew-s</g:id>
 <g:item_group_id>maryland-blue-crab-embroidered-crewneck-sweatshirt</g:item_group_id>
 <g:title>Maryland Blue Crab Embroidered Crewneck Sweatshirt - Size S</g:title>
 <g:description>The blue crab — Maryland's pride, pulled from the Chesapeake Bay. This one is a small red crab on denim, for the Old Line State.</g:description>
@@ -4984,7 +4984,7 @@
 <g:shipping><g:country>US</g:country><g:service>Standard</g:service><g:price>4.95 USD</g:price></g:shipping>
 </item>
 <item>
-<g:id>maryland-blue-crab-embroidered-crewneck-sweatshirt-m</g:id>
+<g:id>maryland-blue-crab-crew-m</g:id>
 <g:item_group_id>maryland-blue-crab-embroidered-crewneck-sweatshirt</g:item_group_id>
 <g:title>Maryland Blue Crab Embroidered Crewneck Sweatshirt - Size M</g:title>
 <g:description>The blue crab — Maryland's pride, pulled from the Chesapeake Bay. This one is a small red crab on denim, for the Old Line State.</g:description>
@@ -5004,7 +5004,7 @@
 <g:shipping><g:country>US</g:country><g:service>Standard</g:service><g:price>4.95 USD</g:price></g:shipping>
 </item>
 <item>
-<g:id>maryland-blue-crab-embroidered-crewneck-sweatshirt-l</g:id>
+<g:id>maryland-blue-crab-crew-l</g:id>
 <g:item_group_id>maryland-blue-crab-embroidered-crewneck-sweatshirt</g:item_group_id>
 <g:title>Maryland Blue Crab Embroidered Crewneck Sweatshirt - Size L</g:title>
 <g:description>The blue crab — Maryland's pride, pulled from the Chesapeake Bay. This one is a small red crab on denim, for the Old Line State.</g:description>
@@ -5024,7 +5024,7 @@
 <g:shipping><g:country>US</g:country><g:service>Standard</g:service><g:price>4.95 USD</g:price></g:shipping>
 </item>
 <item>
-<g:id>maryland-blue-crab-embroidered-crewneck-sweatshirt-xl</g:id>
+<g:id>maryland-blue-crab-crew-xl</g:id>
 <g:item_group_id>maryland-blue-crab-embroidered-crewneck-sweatshirt</g:item_group_id>
 <g:title>Maryland Blue Crab Embroidered Crewneck Sweatshirt - Size XL</g:title>
 <g:description>The blue crab — Maryland's pride, pulled from the Chesapeake Bay. This one is a small red crab on denim, for the Old Line State.</g:description>
@@ -8084,7 +8084,7 @@
 <g:shipping><g:country>US</g:country><g:service>Standard</g:service><g:price>4.95 USD</g:price></g:shipping>
 </item>
 <item>
-<g:id>new-york-statue-of-liberty-embroidered-crewneck-sweatshirt-s</g:id>
+<g:id>new-york-statue-of-liberty-crew-s</g:id>
 <g:item_group_id>new-york-statue-of-liberty-embroidered-crewneck-sweatshirt</g:item_group_id>
 <g:title>New York Statue of Liberty Embroidered Crewneck Sweatshirt - Size S</g:title>
 <g:description>Lady Liberty — a gift from France, a symbol of welcome, standing in the harbor since 1886. This one is a small green silhouette on navy, for New York.</g:description>
@@ -8104,7 +8104,7 @@
 <g:shipping><g:country>US</g:country><g:service>Standard</g:service><g:price>4.95 USD</g:price></g:shipping>
 </item>
 <item>
-<g:id>new-york-statue-of-liberty-embroidered-crewneck-sweatshirt-m</g:id>
+<g:id>new-york-statue-of-liberty-crew-m</g:id>
 <g:item_group_id>new-york-statue-of-liberty-embroidered-crewneck-sweatshirt</g:item_group_id>
 <g:title>New York Statue of Liberty Embroidered Crewneck Sweatshirt - Size M</g:title>
 <g:description>Lady Liberty — a gift from France, a symbol of welcome, standing in the harbor since 1886. This one is a small green silhouette on navy, for New York.</g:description>
@@ -8124,7 +8124,7 @@
 <g:shipping><g:country>US</g:country><g:service>Standard</g:service><g:price>4.95 USD</g:price></g:shipping>
 </item>
 <item>
-<g:id>new-york-statue-of-liberty-embroidered-crewneck-sweatshirt-l</g:id>
+<g:id>new-york-statue-of-liberty-crew-l</g:id>
 <g:item_group_id>new-york-statue-of-liberty-embroidered-crewneck-sweatshirt</g:item_group_id>
 <g:title>New York Statue of Liberty Embroidered Crewneck Sweatshirt - Size L</g:title>
 <g:description>Lady Liberty — a gift from France, a symbol of welcome, standing in the harbor since 1886. This one is a small green silhouette on navy, for New York.</g:description>
@@ -8144,7 +8144,7 @@
 <g:shipping><g:country>US</g:country><g:service>Standard</g:service><g:price>4.95 USD</g:price></g:shipping>
 </item>
 <item>
-<g:id>new-york-statue-of-liberty-embroidered-crewneck-sweatshirt-xl</g:id>
+<g:id>new-york-statue-of-liberty-crew-xl</g:id>
 <g:item_group_id>new-york-statue-of-liberty-embroidered-crewneck-sweatshirt</g:item_group_id>
 <g:title>New York Statue of Liberty Embroidered Crewneck Sweatshirt - Size XL</g:title>
 <g:description>Lady Liberty — a gift from France, a symbol of welcome, standing in the harbor since 1886. This one is a small green silhouette on navy, for New York.</g:description>
@@ -8404,7 +8404,7 @@
 <g:shipping><g:country>US</g:country><g:service>Standard</g:service><g:price>4.95 USD</g:price></g:shipping>
 </item>
 <item>
-<g:id>north-carolina-cardinal-embroidered-crewneck-sweatshirt-s</g:id>
+<g:id>north-carolina-cardinal-crew-s</g:id>
 <g:item_group_id>north-carolina-cardinal-embroidered-crewneck-sweatshirt</g:item_group_id>
 <g:title>North Carolina Cardinal Embroidered Crewneck Sweatshirt - Size S</g:title>
 <g:description>The cardinal is North Carolina's state bird — a flash of red against the winter trees. This one is stitched in deep red thread, small on the left chest, the way you'd spot a cardinal in the yard.</g:description>
@@ -8424,7 +8424,7 @@
 <g:shipping><g:country>US</g:country><g:service>Standard</g:service><g:price>4.95 USD</g:price></g:shipping>
 </item>
 <item>
-<g:id>north-carolina-cardinal-embroidered-crewneck-sweatshirt-m</g:id>
+<g:id>north-carolina-cardinal-crew-m</g:id>
 <g:item_group_id>north-carolina-cardinal-embroidered-crewneck-sweatshirt</g:item_group_id>
 <g:title>North Carolina Cardinal Embroidered Crewneck Sweatshirt - Size M</g:title>
 <g:description>The cardinal is North Carolina's state bird — a flash of red against the winter trees. This one is stitched in deep red thread, small on the left chest, the way you'd spot a cardinal in the yard.</g:description>
@@ -8444,7 +8444,7 @@
 <g:shipping><g:country>US</g:country><g:service>Standard</g:service><g:price>4.95 USD</g:price></g:shipping>
 </item>
 <item>
-<g:id>north-carolina-cardinal-embroidered-crewneck-sweatshirt-l</g:id>
+<g:id>north-carolina-cardinal-crew-l</g:id>
 <g:item_group_id>north-carolina-cardinal-embroidered-crewneck-sweatshirt</g:item_group_id>
 <g:title>North Carolina Cardinal Embroidered Crewneck Sweatshirt - Size L</g:title>
 <g:description>The cardinal is North Carolina's state bird — a flash of red against the winter trees. This one is stitched in deep red thread, small on the left chest, the way you'd spot a cardinal in the yard.</g:description>
@@ -8464,7 +8464,7 @@
 <g:shipping><g:country>US</g:country><g:service>Standard</g:service><g:price>4.95 USD</g:price></g:shipping>
 </item>
 <item>
-<g:id>north-carolina-cardinal-embroidered-crewneck-sweatshirt-xl</g:id>
+<g:id>north-carolina-cardinal-crew-xl</g:id>
 <g:item_group_id>north-carolina-cardinal-embroidered-crewneck-sweatshirt</g:item_group_id>
 <g:title>North Carolina Cardinal Embroidered Crewneck Sweatshirt - Size XL</g:title>
 <g:description>The cardinal is North Carolina's state bird — a flash of red against the winter trees. This one is stitched in deep red thread, small on the left chest, the way you'd spot a cardinal in the yard.</g:description>
@@ -8644,7 +8644,7 @@
 <g:shipping><g:country>US</g:country><g:service>Standard</g:service><g:price>4.95 USD</g:price></g:shipping>
 </item>
 <item>
-<g:id>outer-banks-lighthouse-embroidered-crewneck-sweatshirt-s</g:id>
+<g:id>outer-banks-lighthouse-crew-s</g:id>
 <g:item_group_id>outer-banks-lighthouse-embroidered-crewneck-sweatshirt</g:item_group_id>
 <g:title>Outer Banks Lighthouse Embroidered Crewneck Sweatshirt - Size S</g:title>
 <g:description>The Cape Hatteras lighthouse — black-and-white stripes, guiding ships home since 1870. This one is the lighthouse on white, for the coast that feels like home.</g:description>
@@ -8664,7 +8664,7 @@
 <g:shipping><g:country>US</g:country><g:service>Standard</g:service><g:price>4.95 USD</g:price></g:shipping>
 </item>
 <item>
-<g:id>outer-banks-lighthouse-embroidered-crewneck-sweatshirt-m</g:id>
+<g:id>outer-banks-lighthouse-crew-m</g:id>
 <g:item_group_id>outer-banks-lighthouse-embroidered-crewneck-sweatshirt</g:item_group_id>
 <g:title>Outer Banks Lighthouse Embroidered Crewneck Sweatshirt - Size M</g:title>
 <g:description>The Cape Hatteras lighthouse — black-and-white stripes, guiding ships home since 1870. This one is the lighthouse on white, for the coast that feels like home.</g:description>
@@ -8684,7 +8684,7 @@
 <g:shipping><g:country>US</g:country><g:service>Standard</g:service><g:price>4.95 USD</g:price></g:shipping>
 </item>
 <item>
-<g:id>outer-banks-lighthouse-embroidered-crewneck-sweatshirt-l</g:id>
+<g:id>outer-banks-lighthouse-crew-l</g:id>
 <g:item_group_id>outer-banks-lighthouse-embroidered-crewneck-sweatshirt</g:item_group_id>
 <g:title>Outer Banks Lighthouse Embroidered Crewneck Sweatshirt - Size L</g:title>
 <g:description>The Cape Hatteras lighthouse — black-and-white stripes, guiding ships home since 1870. This one is the lighthouse on white, for the coast that feels like home.</g:description>
@@ -8704,7 +8704,7 @@
 <g:shipping><g:country>US</g:country><g:service>Standard</g:service><g:price>4.95 USD</g:price></g:shipping>
 </item>
 <item>
-<g:id>outer-banks-lighthouse-embroidered-crewneck-sweatshirt-xl</g:id>
+<g:id>outer-banks-lighthouse-crew-xl</g:id>
 <g:item_group_id>outer-banks-lighthouse-embroidered-crewneck-sweatshirt</g:item_group_id>
 <g:title>Outer Banks Lighthouse Embroidered Crewneck Sweatshirt - Size XL</g:title>
 <g:description>The Cape Hatteras lighthouse — black-and-white stripes, guiding ships home since 1870. This one is the lighthouse on white, for the coast that feels like home.</g:description>
@@ -9124,7 +9124,7 @@
 <g:shipping><g:country>US</g:country><g:service>Standard</g:service><g:price>4.95 USD</g:price></g:shipping>
 </item>
 <item>
-<g:id>carolina-black-panther-embroidered-crewneck-sweatshirt-s</g:id>
+<g:id>carolina-black-panther-crew-s</g:id>
 <g:item_group_id>carolina-black-panther-embroidered-crewneck-sweatshirt</g:item_group_id>
 <g:title>Carolina Black Panther Embroidered Crewneck Sweatshirt - Size S</g:title>
 <g:description>The black panther — a shadow in the Carolina pines, slipping through the woods on silent feet. This one is a small black panther on Carolina blue, for the Carolinas.</g:description>
@@ -9144,7 +9144,7 @@
 <g:shipping><g:country>US</g:country><g:service>Standard</g:service><g:price>4.95 USD</g:price></g:shipping>
 </item>
 <item>
-<g:id>carolina-black-panther-embroidered-crewneck-sweatshirt-m</g:id>
+<g:id>carolina-black-panther-crew-m</g:id>
 <g:item_group_id>carolina-black-panther-embroidered-crewneck-sweatshirt</g:item_group_id>
 <g:title>Carolina Black Panther Embroidered Crewneck Sweatshirt - Size M</g:title>
 <g:description>The black panther — a shadow in the Carolina pines, slipping through the woods on silent feet. This one is a small black panther on Carolina blue, for the Carolinas.</g:description>
@@ -9164,7 +9164,7 @@
 <g:shipping><g:country>US</g:country><g:service>Standard</g:service><g:price>4.95 USD</g:price></g:shipping>
 </item>
 <item>
-<g:id>carolina-black-panther-embroidered-crewneck-sweatshirt-l</g:id>
+<g:id>carolina-black-panther-crew-l</g:id>
 <g:item_group_id>carolina-black-panther-embroidered-crewneck-sweatshirt</g:item_group_id>
 <g:title>Carolina Black Panther Embroidered Crewneck Sweatshirt - Size L</g:title>
 <g:description>The black panther — a shadow in the Carolina pines, slipping through the woods on silent feet. This one is a small black panther on Carolina blue, for the Carolinas.</g:description>
@@ -9184,7 +9184,7 @@
 <g:shipping><g:country>US</g:country><g:service>Standard</g:service><g:price>4.95 USD</g:price></g:shipping>
 </item>
 <item>
-<g:id>carolina-black-panther-embroidered-crewneck-sweatshirt-xl</g:id>
+<g:id>carolina-black-panther-crew-xl</g:id>
 <g:item_group_id>carolina-black-panther-embroidered-crewneck-sweatshirt</g:item_group_id>
 <g:title>Carolina Black Panther Embroidered Crewneck Sweatshirt - Size XL</g:title>
 <g:description>The black panther — a shadow in the Carolina pines, slipping through the woods on silent feet. This one is a small black panther on Carolina blue, for the Carolinas.</g:description>
@@ -9284,7 +9284,7 @@
 <g:shipping><g:country>US</g:country><g:service>Standard</g:service><g:price>4.95 USD</g:price></g:shipping>
 </item>
 <item>
-<g:id>philadelphia-bald-eagle-embroidered-crewneck-sweatshirt-s</g:id>
+<g:id>philadelphia-bald-eagle-crew-s</g:id>
 <g:item_group_id>philadelphia-bald-eagle-embroidered-crewneck-sweatshirt</g:item_group_id>
 <g:title>Philadelphia Bald Eagle Embroidered Crewneck Sweatshirt - Size S</g:title>
 <g:description>The bald eagle — white head and gold beak, perched on a branch above the city where it all began. This one is a small bald eagle on forest green, for Philadelphia.</g:description>
@@ -9304,7 +9304,7 @@
 <g:shipping><g:country>US</g:country><g:service>Standard</g:service><g:price>4.95 USD</g:price></g:shipping>
 </item>
 <item>
-<g:id>philadelphia-bald-eagle-embroidered-crewneck-sweatshirt-m</g:id>
+<g:id>philadelphia-bald-eagle-crew-m</g:id>
 <g:item_group_id>philadelphia-bald-eagle-embroidered-crewneck-sweatshirt</g:item_group_id>
 <g:title>Philadelphia Bald Eagle Embroidered Crewneck Sweatshirt - Size M</g:title>
 <g:description>The bald eagle — white head and gold beak, perched on a branch above the city where it all began. This one is a small bald eagle on forest green, for Philadelphia.</g:description>
@@ -9324,7 +9324,7 @@
 <g:shipping><g:country>US</g:country><g:service>Standard</g:service><g:price>4.95 USD</g:price></g:shipping>
 </item>
 <item>
-<g:id>philadelphia-bald-eagle-embroidered-crewneck-sweatshirt-l</g:id>
+<g:id>philadelphia-bald-eagle-crew-l</g:id>
 <g:item_group_id>philadelphia-bald-eagle-embroidered-crewneck-sweatshirt</g:item_group_id>
 <g:title>Philadelphia Bald Eagle Embroidered Crewneck Sweatshirt - Size L</g:title>
 <g:description>The bald eagle — white head and gold beak, perched on a branch above the city where it all began. This one is a small bald eagle on forest green, for Philadelphia.</g:description>
@@ -9344,7 +9344,7 @@
 <g:shipping><g:country>US</g:country><g:service>Standard</g:service><g:price>4.95 USD</g:price></g:shipping>
 </item>
 <item>
-<g:id>philadelphia-bald-eagle-embroidered-crewneck-sweatshirt-xl</g:id>
+<g:id>philadelphia-bald-eagle-crew-xl</g:id>
 <g:item_group_id>philadelphia-bald-eagle-embroidered-crewneck-sweatshirt</g:item_group_id>
 <g:title>Philadelphia Bald Eagle Embroidered Crewneck Sweatshirt - Size XL</g:title>
 <g:description>The bald eagle — white head and gold beak, perched on a branch above the city where it all began. This one is a small bald eagle on forest green, for Philadelphia.</g:description>
@@ -10464,7 +10464,7 @@
 <g:shipping><g:country>US</g:country><g:service>Standard</g:service><g:price>4.95 USD</g:price></g:shipping>
 </item>
 <item>
-<g:id>cincinnati-tiger-embroidered-crewneck-sweatshirt-xl</g:id>
+<g:id>cincinnati-tiger-crew-xl</g:id>
 <g:item_group_id>cincinnati-tiger-embroidered-crewneck-sweatshirt</g:item_group_id>
 <g:title>Cincinnati Tiger Embroidered Crewneck Sweatshirt - Size XL</g:title>
 <g:description>The tiger — orange with black stripes, stalking low through the grass. This one is a small orange tiger on black, for Cincinnati.</g:description>
@@ -10624,7 +10624,7 @@
 <g:shipping><g:country>US</g:country><g:service>Standard</g:service><g:price>4.95 USD</g:price></g:shipping>
 </item>
 <item>
-<g:id>arizona-cardinal-embroidered-crewneck-sweatshirt-xl</g:id>
+<g:id>arizona-cardinal-crew-xl</g:id>
 <g:item_group_id>arizona-cardinal-embroidered-crewneck-sweatshirt</g:item_group_id>
 <g:title>Arizona Cardinal Embroidered Crewneck Sweatshirt - Size XL</g:title>
 <g:description>The cardinal — red with a black mask, perched on a green saguaro cactus in the desert sun. This one is a small red cardinal on black, for Arizona.</g:description>
@@ -10724,7 +10724,7 @@
 <g:shipping><g:country>US</g:country><g:service>Standard</g:service><g:price>4.95 USD</g:price></g:shipping>
 </item>
 <item>
-<g:id>cleveland-bulldog-embroidered-crewneck-sweatshirt-s</g:id>
+<g:id>cleveland-bulldog-crew-s</g:id>
 <g:item_group_id>cleveland-bulldog-embroidered-crewneck-sweatshirt</g:item_group_id>
 <g:title>Cleveland Bulldog Embroidered Crewneck Sweatshirt - Size S</g:title>
 <g:description>The bulldog — grey with a white chest and an orange collar, standing square and unbothered. This one is a small grey bulldog on dark chocolate, for Cleveland.</g:description>
@@ -10744,7 +10744,7 @@
 <g:shipping><g:country>US</g:country><g:service>Standard</g:service><g:price>4.95 USD</g:price></g:shipping>
 </item>
 <item>
-<g:id>cleveland-bulldog-embroidered-crewneck-sweatshirt-m</g:id>
+<g:id>cleveland-bulldog-crew-m</g:id>
 <g:item_group_id>cleveland-bulldog-embroidered-crewneck-sweatshirt</g:item_group_id>
 <g:title>Cleveland Bulldog Embroidered Crewneck Sweatshirt - Size M</g:title>
 <g:description>The bulldog — grey with a white chest and an orange collar, standing square and unbothered. This one is a small grey bulldog on dark chocolate, for Cleveland.</g:description>
@@ -10764,7 +10764,7 @@
 <g:shipping><g:country>US</g:country><g:service>Standard</g:service><g:price>4.95 USD</g:price></g:shipping>
 </item>
 <item>
-<g:id>cleveland-bulldog-embroidered-crewneck-sweatshirt-l</g:id>
+<g:id>cleveland-bulldog-crew-l</g:id>
 <g:item_group_id>cleveland-bulldog-embroidered-crewneck-sweatshirt</g:item_group_id>
 <g:title>Cleveland Bulldog Embroidered Crewneck Sweatshirt - Size L</g:title>
 <g:description>The bulldog — grey with a white chest and an orange collar, standing square and unbothered. This one is a small grey bulldog on dark chocolate, for Cleveland.</g:description>
@@ -10784,7 +10784,7 @@
 <g:shipping><g:country>US</g:country><g:service>Standard</g:service><g:price>4.95 USD</g:price></g:shipping>
 </item>
 <item>
-<g:id>cleveland-bulldog-embroidered-crewneck-sweatshirt-xl</g:id>
+<g:id>cleveland-bulldog-crew-xl</g:id>
 <g:item_group_id>cleveland-bulldog-embroidered-crewneck-sweatshirt</g:item_group_id>
 <g:title>Cleveland Bulldog Embroidered Crewneck Sweatshirt - Size XL</g:title>
 <g:description>The bulldog — grey with a white chest and an orange collar, standing square and unbothered. This one is a small grey bulldog on dark chocolate, for Cleveland.</g:description>
@@ -11204,7 +11204,7 @@
 <g:shipping><g:country>US</g:country><g:service>Standard</g:service><g:price>4.95 USD</g:price></g:shipping>
 </item>
 <item>
-<g:id>green-bay-cheese-wedge-embroidered-crewneck-sweatshirt-s</g:id>
+<g:id>green-bay-cheese-wedge-crew-s</g:id>
 <g:item_group_id>green-bay-cheese-wedge-embroidered-crewneck-sweatshirt</g:item_group_id>
 <g:title>Green Bay Cheese Wedge Embroidered Crewneck Sweatshirt - Size S</g:title>
 <g:description>The cheese wedge — gold with black holes, the pride of Wisconsin dairy country. This one is a small gold cheese wedge on forest green, for Green Bay.</g:description>
@@ -11224,7 +11224,7 @@
 <g:shipping><g:country>US</g:country><g:service>Standard</g:service><g:price>4.95 USD</g:price></g:shipping>
 </item>
 <item>
-<g:id>green-bay-cheese-wedge-embroidered-crewneck-sweatshirt-m</g:id>
+<g:id>green-bay-cheese-wedge-crew-m</g:id>
 <g:item_group_id>green-bay-cheese-wedge-embroidered-crewneck-sweatshirt</g:item_group_id>
 <g:title>Green Bay Cheese Wedge Embroidered Crewneck Sweatshirt - Size M</g:title>
 <g:description>The cheese wedge — gold with black holes, the pride of Wisconsin dairy country. This one is a small gold cheese wedge on forest green, for Green Bay.</g:description>
@@ -11244,7 +11244,7 @@
 <g:shipping><g:country>US</g:country><g:service>Standard</g:service><g:price>4.95 USD</g:price></g:shipping>
 </item>
 <item>
-<g:id>green-bay-cheese-wedge-embroidered-crewneck-sweatshirt-l</g:id>
+<g:id>green-bay-cheese-wedge-crew-l</g:id>
 <g:item_group_id>green-bay-cheese-wedge-embroidered-crewneck-sweatshirt</g:item_group_id>
 <g:title>Green Bay Cheese Wedge Embroidered Crewneck Sweatshirt - Size L</g:title>
 <g:description>The cheese wedge — gold with black holes, the pride of Wisconsin dairy country. This one is a small gold cheese wedge on forest green, for Green Bay.</g:description>
@@ -11264,7 +11264,7 @@
 <g:shipping><g:country>US</g:country><g:service>Standard</g:service><g:price>4.95 USD</g:price></g:shipping>
 </item>
 <item>
-<g:id>green-bay-cheese-wedge-embroidered-crewneck-sweatshirt-xl</g:id>
+<g:id>green-bay-cheese-wedge-crew-xl</g:id>
 <g:item_group_id>green-bay-cheese-wedge-embroidered-crewneck-sweatshirt</g:item_group_id>
 <g:title>Green Bay Cheese Wedge Embroidered Crewneck Sweatshirt - Size XL</g:title>
 <g:description>The cheese wedge — gold with black holes, the pride of Wisconsin dairy country. This one is a small gold cheese wedge on forest green, for Green Bay.</g:description>
@@ -11424,7 +11424,7 @@
 <g:shipping><g:country>US</g:country><g:service>Standard</g:service><g:price>4.95 USD</g:price></g:shipping>
 </item>
 <item>
-<g:id>houston-longhorn-embroidered-crewneck-sweatshirt-xl</g:id>
+<g:id>houston-longhorn-crew-xl</g:id>
 <g:item_group_id>houston-longhorn-embroidered-crewneck-sweatshirt</g:item_group_id>
 <g:title>Houston Longhorn Embroidered Crewneck Sweatshirt - Size XL</g:title>
 <g:description>The longhorn — grey with long white horns and a white belly, standing square on the ground line. This one is a small grey longhorn on navy, for Houston.</g:description>
@@ -11524,7 +11524,7 @@
 <g:shipping><g:country>US</g:country><g:service>Standard</g:service><g:price>4.95 USD</g:price></g:shipping>
 </item>
 <item>
-<g:id>indianapolis-colt-embroidered-crewneck-sweatshirt-s</g:id>
+<g:id>indianapolis-colt-crew-s</g:id>
 <g:item_group_id>indianapolis-colt-embroidered-crewneck-sweatshirt</g:item_group_id>
 <g:title>Indianapolis Colt Embroidered Crewneck Sweatshirt - Size S</g:title>
 <g:description>The colt — a young white horse with grey patches and a grey mane, all legs and promise. This one is a small white colt on royal, for Indianapolis.</g:description>
@@ -11544,7 +11544,7 @@
 <g:shipping><g:country>US</g:country><g:service>Standard</g:service><g:price>4.95 USD</g:price></g:shipping>
 </item>
 <item>
-<g:id>indianapolis-colt-embroidered-crewneck-sweatshirt-m</g:id>
+<g:id>indianapolis-colt-crew-m</g:id>
 <g:item_group_id>indianapolis-colt-embroidered-crewneck-sweatshirt</g:item_group_id>
 <g:title>Indianapolis Colt Embroidered Crewneck Sweatshirt - Size M</g:title>
 <g:description>The colt — a young white horse with grey patches and a grey mane, all legs and promise. This one is a small white colt on royal, for Indianapolis.</g:description>
@@ -11564,7 +11564,7 @@
 <g:shipping><g:country>US</g:country><g:service>Standard</g:service><g:price>4.95 USD</g:price></g:shipping>
 </item>
 <item>
-<g:id>indianapolis-colt-embroidered-crewneck-sweatshirt-l</g:id>
+<g:id>indianapolis-colt-crew-l</g:id>
 <g:item_group_id>indianapolis-colt-embroidered-crewneck-sweatshirt</g:item_group_id>
 <g:title>Indianapolis Colt Embroidered Crewneck Sweatshirt - Size L</g:title>
 <g:description>The colt — a young white horse with grey patches and a grey mane, all legs and promise. This one is a small white colt on royal, for Indianapolis.</g:description>
@@ -11584,7 +11584,7 @@
 <g:shipping><g:country>US</g:country><g:service>Standard</g:service><g:price>4.95 USD</g:price></g:shipping>
 </item>
 <item>
-<g:id>indianapolis-colt-embroidered-crewneck-sweatshirt-xl</g:id>
+<g:id>indianapolis-colt-crew-xl</g:id>
 <g:item_group_id>indianapolis-colt-embroidered-crewneck-sweatshirt</g:item_group_id>
 <g:title>Indianapolis Colt Embroidered Crewneck Sweatshirt - Size XL</g:title>
 <g:description>The colt — a young white horse with grey patches and a grey mane, all legs and promise. This one is a small white colt on royal, for Indianapolis.</g:description>
@@ -11684,7 +11684,7 @@
 <g:shipping><g:country>US</g:country><g:service>Standard</g:service><g:price>4.95 USD</g:price></g:shipping>
 </item>
 <item>
-<g:id>jacksonville-jaguar-embroidered-crewneck-sweatshirt-s</g:id>
+<g:id>jacksonville-jaguar-crew-s</g:id>
 <g:item_group_id>jacksonville-jaguar-embroidered-crewneck-sweatshirt</g:item_group_id>
 <g:title>Jacksonville Jaguar Embroidered Crewneck Sweatshirt - Size S</g:title>
 <g:description>The jaguar — old gold with black rosette spots and a white chest, moving quiet through the Florida wild. This one is a small jaguar on jade dome, for Jacksonville.</g:description>
@@ -11704,7 +11704,7 @@
 <g:shipping><g:country>US</g:country><g:service>Standard</g:service><g:price>4.95 USD</g:price></g:shipping>
 </item>
 <item>
-<g:id>jacksonville-jaguar-embroidered-crewneck-sweatshirt-m</g:id>
+<g:id>jacksonville-jaguar-crew-m</g:id>
 <g:item_group_id>jacksonville-jaguar-embroidered-crewneck-sweatshirt</g:item_group_id>
 <g:title>Jacksonville Jaguar Embroidered Crewneck Sweatshirt - Size M</g:title>
 <g:description>The jaguar — old gold with black rosette spots and a white chest, moving quiet through the Florida wild. This one is a small jaguar on jade dome, for Jacksonville.</g:description>
@@ -11724,7 +11724,7 @@
 <g:shipping><g:country>US</g:country><g:service>Standard</g:service><g:price>4.95 USD</g:price></g:shipping>
 </item>
 <item>
-<g:id>jacksonville-jaguar-embroidered-crewneck-sweatshirt-l</g:id>
+<g:id>jacksonville-jaguar-crew-l</g:id>
 <g:item_group_id>jacksonville-jaguar-embroidered-crewneck-sweatshirt</g:item_group_id>
 <g:title>Jacksonville Jaguar Embroidered Crewneck Sweatshirt - Size L</g:title>
 <g:description>The jaguar — old gold with black rosette spots and a white chest, moving quiet through the Florida wild. This one is a small jaguar on jade dome, for Jacksonville.</g:description>
@@ -11744,7 +11744,7 @@
 <g:shipping><g:country>US</g:country><g:service>Standard</g:service><g:price>4.95 USD</g:price></g:shipping>
 </item>
 <item>
-<g:id>jacksonville-jaguar-embroidered-crewneck-sweatshirt-xl</g:id>
+<g:id>jacksonville-jaguar-crew-xl</g:id>
 <g:item_group_id>jacksonville-jaguar-embroidered-crewneck-sweatshirt</g:item_group_id>
 <g:title>Jacksonville Jaguar Embroidered Crewneck Sweatshirt - Size XL</g:title>
 <g:description>The jaguar — old gold with black rosette spots and a white chest, moving quiet through the Florida wild. This one is a small jaguar on jade dome, for Jacksonville.</g:description>
@@ -11844,7 +11844,7 @@
 <g:shipping><g:country>US</g:country><g:service>Standard</g:service><g:price>4.95 USD</g:price></g:shipping>
 </item>
 <item>
-<g:id>kansas-city-arrowhead-embroidered-crewneck-sweatshirt-s</g:id>
+<g:id>kansas-city-arrowhead-crew-s</g:id>
 <g:item_group_id>kansas-city-arrowhead-embroidered-crewneck-sweatshirt</g:item_group_id>
 <g:title>Kansas City Arrowhead Embroidered Crewneck Sweatshirt - Size S</g:title>
 <g:description>The arrowhead — a grey stone point with black flaked edges, sharp as the day it was knapped. This one is a small grey arrowhead on red, for Kansas City.</g:description>
@@ -11864,7 +11864,7 @@
 <g:shipping><g:country>US</g:country><g:service>Standard</g:service><g:price>4.95 USD</g:price></g:shipping>
 </item>
 <item>
-<g:id>kansas-city-arrowhead-embroidered-crewneck-sweatshirt-m</g:id>
+<g:id>kansas-city-arrowhead-crew-m</g:id>
 <g:item_group_id>kansas-city-arrowhead-embroidered-crewneck-sweatshirt</g:item_group_id>
 <g:title>Kansas City Arrowhead Embroidered Crewneck Sweatshirt - Size M</g:title>
 <g:description>The arrowhead — a grey stone point with black flaked edges, sharp as the day it was knapped. This one is a small grey arrowhead on red, for Kansas City.</g:description>
@@ -11884,7 +11884,7 @@
 <g:shipping><g:country>US</g:country><g:service>Standard</g:service><g:price>4.95 USD</g:price></g:shipping>
 </item>
 <item>
-<g:id>kansas-city-arrowhead-embroidered-crewneck-sweatshirt-l</g:id>
+<g:id>kansas-city-arrowhead-crew-l</g:id>
 <g:item_group_id>kansas-city-arrowhead-embroidered-crewneck-sweatshirt</g:item_group_id>
 <g:title>Kansas City Arrowhead Embroidered Crewneck Sweatshirt - Size L</g:title>
 <g:description>The arrowhead — a grey stone point with black flaked edges, sharp as the day it was knapped. This one is a small grey arrowhead on red, for Kansas City.</g:description>
@@ -11904,7 +11904,7 @@
 <g:shipping><g:country>US</g:country><g:service>Standard</g:service><g:price>4.95 USD</g:price></g:shipping>
 </item>
 <item>
-<g:id>kansas-city-arrowhead-embroidered-crewneck-sweatshirt-xl</g:id>
+<g:id>kansas-city-arrowhead-crew-xl</g:id>
 <g:item_group_id>kansas-city-arrowhead-embroidered-crewneck-sweatshirt</g:item_group_id>
 <g:title>Kansas City Arrowhead Embroidered Crewneck Sweatshirt - Size XL</g:title>
 <g:description>The arrowhead — a grey stone point with black flaked edges, sharp as the day it was knapped. This one is a small grey arrowhead on red, for Kansas City.</g:description>
@@ -12004,7 +12004,7 @@
 <g:shipping><g:country>US</g:country><g:service>Standard</g:service><g:price>4.95 USD</g:price></g:shipping>
 </item>
 <item>
-<g:id>los-angeles-lightning-bolt-embroidered-crewneck-sweatshirt-s</g:id>
+<g:id>los-angeles-lightning-bolt-crew-s</g:id>
 <g:item_group_id>los-angeles-lightning-bolt-embroidered-crewneck-sweatshirt</g:item_group_id>
 <g:title>Los Angeles Lightning Bolt Embroidered Crewneck Sweatshirt - Size S</g:title>
 <g:description>The lightning bolt — gold with a black outline, striking fast over the city. This one is a small gold bolt on carolina blue, for Los Angeles.</g:description>
@@ -12024,7 +12024,7 @@
 <g:shipping><g:country>US</g:country><g:service>Standard</g:service><g:price>4.95 USD</g:price></g:shipping>
 </item>
 <item>
-<g:id>los-angeles-lightning-bolt-embroidered-crewneck-sweatshirt-m</g:id>
+<g:id>los-angeles-lightning-bolt-crew-m</g:id>
 <g:item_group_id>los-angeles-lightning-bolt-embroidered-crewneck-sweatshirt</g:item_group_id>
 <g:title>Los Angeles Lightning Bolt Embroidered Crewneck Sweatshirt - Size M</g:title>
 <g:description>The lightning bolt — gold with a black outline, striking fast over the city. This one is a small gold bolt on carolina blue, for Los Angeles.</g:description>
@@ -12044,7 +12044,7 @@
 <g:shipping><g:country>US</g:country><g:service>Standard</g:service><g:price>4.95 USD</g:price></g:shipping>
 </item>
 <item>
-<g:id>los-angeles-lightning-bolt-embroidered-crewneck-sweatshirt-l</g:id>
+<g:id>los-angeles-lightning-bolt-crew-l</g:id>
 <g:item_group_id>los-angeles-lightning-bolt-embroidered-crewneck-sweatshirt</g:item_group_id>
 <g:title>Los Angeles Lightning Bolt Embroidered Crewneck Sweatshirt - Size L</g:title>
 <g:description>The lightning bolt — gold with a black outline, striking fast over the city. This one is a small gold bolt on carolina blue, for Los Angeles.</g:description>
@@ -12064,7 +12064,7 @@
 <g:shipping><g:country>US</g:country><g:service>Standard</g:service><g:price>4.95 USD</g:price></g:shipping>
 </item>
 <item>
-<g:id>los-angeles-lightning-bolt-embroidered-crewneck-sweatshirt-xl</g:id>
+<g:id>los-angeles-lightning-bolt-crew-xl</g:id>
 <g:item_group_id>los-angeles-lightning-bolt-embroidered-crewneck-sweatshirt</g:item_group_id>
 <g:title>Los Angeles Lightning Bolt Embroidered Crewneck Sweatshirt - Size XL</g:title>
 <g:description>The lightning bolt — gold with a black outline, striking fast over the city. This one is a small gold bolt on carolina blue, for Los Angeles.</g:description>
@@ -12384,7 +12384,7 @@
 <g:shipping><g:country>US</g:country><g:service>Standard</g:service><g:price>4.95 USD</g:price></g:shipping>
 </item>
 <item>
-<g:id>las-vegas-pirate-embroidered-crewneck-sweatshirt-xl</g:id>
+<g:id>las-vegas-pirate-crew-xl</g:id>
 <g:item_group_id>las-vegas-pirate-embroidered-crewneck-sweatshirt</g:item_group_id>
 <g:title>Las Vegas Pirate Embroidered Crewneck Sweatshirt - Size XL</g:title>
 <g:description>The pirate — a black tricorn hat with a skull emblem, an eyepatch and a red sash, ready for trouble. This one is a small pirate on black, for Las Vegas.</g:description>
@@ -12484,7 +12484,7 @@
 <g:shipping><g:country>US</g:country><g:service>Standard</g:service><g:price>4.95 USD</g:price></g:shipping>
 </item>
 <item>
-<g:id>minnesota-viking-ship-embroidered-crewneck-sweatshirt-s</g:id>
+<g:id>minnesota-viking-ship-crew-s</g:id>
 <g:item_group_id>minnesota-viking-ship-embroidered-crewneck-sweatshirt</g:item_group_id>
 <g:title>Minnesota Viking Ship Embroidered Crewneck Sweatshirt - Size S</g:title>
 <g:description>The viking ship — a longship with a red-and-white striped sail, a grey dragon prow and an old gold hull, riding a black water line. This one is a small longship on purple, for Minnesota.</g:description>
@@ -12504,7 +12504,7 @@
 <g:shipping><g:country>US</g:country><g:service>Standard</g:service><g:price>4.95 USD</g:price></g:shipping>
 </item>
 <item>
-<g:id>minnesota-viking-ship-embroidered-crewneck-sweatshirt-m</g:id>
+<g:id>minnesota-viking-ship-crew-m</g:id>
 <g:item_group_id>minnesota-viking-ship-embroidered-crewneck-sweatshirt</g:item_group_id>
 <g:title>Minnesota Viking Ship Embroidered Crewneck Sweatshirt - Size M</g:title>
 <g:description>The viking ship — a longship with a red-and-white striped sail, a grey dragon prow and an old gold hull, riding a black water line. This one is a small longship on purple, for Minnesota.</g:description>
@@ -12524,7 +12524,7 @@
 <g:shipping><g:country>US</g:country><g:service>Standard</g:service><g:price>4.95 USD</g:price></g:shipping>
 </item>
 <item>
-<g:id>minnesota-viking-ship-embroidered-crewneck-sweatshirt-l</g:id>
+<g:id>minnesota-viking-ship-crew-l</g:id>
 <g:item_group_id>minnesota-viking-ship-embroidered-crewneck-sweatshirt</g:item_group_id>
 <g:title>Minnesota Viking Ship Embroidered Crewneck Sweatshirt - Size L</g:title>
 <g:description>The viking ship — a longship with a red-and-white striped sail, a grey dragon prow and an old gold hull, riding a black water line. This one is a small longship on purple, for Minnesota.</g:description>
@@ -12544,7 +12544,7 @@
 <g:shipping><g:country>US</g:country><g:service>Standard</g:service><g:price>4.95 USD</g:price></g:shipping>
 </item>
 <item>
-<g:id>minnesota-viking-ship-embroidered-crewneck-sweatshirt-xl</g:id>
+<g:id>minnesota-viking-ship-crew-xl</g:id>
 <g:item_group_id>minnesota-viking-ship-embroidered-crewneck-sweatshirt</g:item_group_id>
 <g:title>Minnesota Viking Ship Embroidered Crewneck Sweatshirt - Size XL</g:title>
 <g:description>The viking ship — a longship with a red-and-white striped sail, a grey dragon prow and an old gold hull, riding a black water line. This one is a small longship on purple, for Minnesota.</g:description>
@@ -12644,7 +12644,7 @@
 <g:shipping><g:country>US</g:country><g:service>Standard</g:service><g:price>4.95 USD</g:price></g:shipping>
 </item>
 <item>
-<g:id>new-england-lantern-embroidered-crewneck-sweatshirt-s</g:id>
+<g:id>new-england-lantern-crew-s</g:id>
 <g:item_group_id>new-england-lantern-embroidered-crewneck-sweatshirt</g:item_group_id>
 <g:title>New England Lantern Embroidered Crewneck Sweatshirt - Size S</g:title>
 <g:description>The lantern — a colonial lantern with an old gold frame and a warm gold glow, beside a black tricorn hat on the ground line. This one is a small lantern on navy, for New England.</g:description>
@@ -12664,7 +12664,7 @@
 <g:shipping><g:country>US</g:country><g:service>Standard</g:service><g:price>4.95 USD</g:price></g:shipping>
 </item>
 <item>
-<g:id>new-england-lantern-embroidered-crewneck-sweatshirt-m</g:id>
+<g:id>new-england-lantern-crew-m</g:id>
 <g:item_group_id>new-england-lantern-embroidered-crewneck-sweatshirt</g:item_group_id>
 <g:title>New England Lantern Embroidered Crewneck Sweatshirt - Size M</g:title>
 <g:description>The lantern — a colonial lantern with an old gold frame and a warm gold glow, beside a black tricorn hat on the ground line. This one is a small lantern on navy, for New England.</g:description>
@@ -12684,7 +12684,7 @@
 <g:shipping><g:country>US</g:country><g:service>Standard</g:service><g:price>4.95 USD</g:price></g:shipping>
 </item>
 <item>
-<g:id>new-england-lantern-embroidered-crewneck-sweatshirt-l</g:id>
+<g:id>new-england-lantern-crew-l</g:id>
 <g:item_group_id>new-england-lantern-embroidered-crewneck-sweatshirt</g:item_group_id>
 <g:title>New England Lantern Embroidered Crewneck Sweatshirt - Size L</g:title>
 <g:description>The lantern — a colonial lantern with an old gold frame and a warm gold glow, beside a black tricorn hat on the ground line. This one is a small lantern on navy, for New England.</g:description>
@@ -12704,7 +12704,7 @@
 <g:shipping><g:country>US</g:country><g:service>Standard</g:service><g:price>4.95 USD</g:price></g:shipping>
 </item>
 <item>
-<g:id>new-england-lantern-embroidered-crewneck-sweatshirt-xl</g:id>
+<g:id>new-england-lantern-crew-xl</g:id>
 <g:item_group_id>new-england-lantern-embroidered-crewneck-sweatshirt</g:item_group_id>
 <g:title>New England Lantern Embroidered Crewneck Sweatshirt - Size XL</g:title>
 <g:description>The lantern — a colonial lantern with an old gold frame and a warm gold glow, beside a black tricorn hat on the ground line. This one is a small lantern on navy, for New England.</g:description>
@@ -12804,7 +12804,7 @@
 <g:shipping><g:country>US</g:country><g:service>Standard</g:service><g:price>4.95 USD</g:price></g:shipping>
 </item>
 <item>
-<g:id>new-orleans-fleur-de-lis-embroidered-crewneck-sweatshirt-s</g:id>
+<g:id>new-orleans-fleur-de-lis-crew-s</g:id>
 <g:item_group_id>new-orleans-fleur-de-lis-embroidered-crewneck-sweatshirt</g:item_group_id>
 <g:title>New Orleans Fleur-de-Lis Embroidered Crewneck Sweatshirt - Size S</g:title>
 <g:description>The fleur-de-lis — gold with black linework, standing on a black ground line with grass tufts. This one is a small gold fleur-de-lis on black, for New Orleans.</g:description>
@@ -12824,7 +12824,7 @@
 <g:shipping><g:country>US</g:country><g:service>Standard</g:service><g:price>4.95 USD</g:price></g:shipping>
 </item>
 <item>
-<g:id>new-orleans-fleur-de-lis-embroidered-crewneck-sweatshirt-m</g:id>
+<g:id>new-orleans-fleur-de-lis-crew-m</g:id>
 <g:item_group_id>new-orleans-fleur-de-lis-embroidered-crewneck-sweatshirt</g:item_group_id>
 <g:title>New Orleans Fleur-de-Lis Embroidered Crewneck Sweatshirt - Size M</g:title>
 <g:description>The fleur-de-lis — gold with black linework, standing on a black ground line with grass tufts. This one is a small gold fleur-de-lis on black, for New Orleans.</g:description>
@@ -12844,7 +12844,7 @@
 <g:shipping><g:country>US</g:country><g:service>Standard</g:service><g:price>4.95 USD</g:price></g:shipping>
 </item>
 <item>
-<g:id>new-orleans-fleur-de-lis-embroidered-crewneck-sweatshirt-l</g:id>
+<g:id>new-orleans-fleur-de-lis-crew-l</g:id>
 <g:item_group_id>new-orleans-fleur-de-lis-embroidered-crewneck-sweatshirt</g:item_group_id>
 <g:title>New Orleans Fleur-de-Lis Embroidered Crewneck Sweatshirt - Size L</g:title>
 <g:description>The fleur-de-lis — gold with black linework, standing on a black ground line with grass tufts. This one is a small gold fleur-de-lis on black, for New Orleans.</g:description>
@@ -12864,7 +12864,7 @@
 <g:shipping><g:country>US</g:country><g:service>Standard</g:service><g:price>4.95 USD</g:price></g:shipping>
 </item>
 <item>
-<g:id>new-orleans-fleur-de-lis-embroidered-crewneck-sweatshirt-xl</g:id>
+<g:id>new-orleans-fleur-de-lis-crew-xl</g:id>
 <g:item_group_id>new-orleans-fleur-de-lis-embroidered-crewneck-sweatshirt</g:item_group_id>
 <g:title>New Orleans Fleur-de-Lis Embroidered Crewneck Sweatshirt - Size XL</g:title>
 <g:description>The fleur-de-lis — gold with black linework, standing on a black ground line with grass tufts. This one is a small gold fleur-de-lis on black, for New Orleans.</g:description>
@@ -13024,7 +13024,7 @@
 <g:shipping><g:country>US</g:country><g:service>Standard</g:service><g:price>4.95 USD</g:price></g:shipping>
 </item>
 <item>
-<g:id>new-york-skyline-embroidered-crewneck-sweatshirt-xl</g:id>
+<g:id>new-york-skyline-crew-xl</g:id>
 <g:item_group_id>new-york-skyline-embroidered-crewneck-sweatshirt</g:item_group_id>
 <g:title>New York Skyline Embroidered Crewneck Sweatshirt - Size XL</g:title>
 <g:description>The skyline — five grey skyscrapers with black linework and gold window lights, standing on a black ground line. This one is a small skyline on royal, for New York.</g:description>
@@ -13124,7 +13124,7 @@
 <g:shipping><g:country>US</g:country><g:service>Standard</g:service><g:price>4.95 USD</g:price></g:shipping>
 </item>
 <item>
-<g:id>new-york-jet-plane-embroidered-crewneck-sweatshirt-s</g:id>
+<g:id>new-york-jet-plane-crew-s</g:id>
 <g:item_group_id>new-york-jet-plane-embroidered-crewneck-sweatshirt</g:item_group_id>
 <g:title>New York Jet Plane Embroidered Crewneck Sweatshirt - Size S</g:title>
 <g:description>The jet — a grey airliner in profile, nose up, with white cockpit and wing accents and a black contrail behind it. This one is a small grey jet on forest green, for New York.</g:description>
@@ -13144,7 +13144,7 @@
 <g:shipping><g:country>US</g:country><g:service>Standard</g:service><g:price>4.95 USD</g:price></g:shipping>
 </item>
 <item>
-<g:id>new-york-jet-plane-embroidered-crewneck-sweatshirt-m</g:id>
+<g:id>new-york-jet-plane-crew-m</g:id>
 <g:item_group_id>new-york-jet-plane-embroidered-crewneck-sweatshirt</g:item_group_id>
 <g:title>New York Jet Plane Embroidered Crewneck Sweatshirt - Size M</g:title>
 <g:description>The jet — a grey airliner in profile, nose up, with white cockpit and wing accents and a black contrail behind it. This one is a small grey jet on forest green, for New York.</g:description>
@@ -13164,7 +13164,7 @@
 <g:shipping><g:country>US</g:country><g:service>Standard</g:service><g:price>4.95 USD</g:price></g:shipping>
 </item>
 <item>
-<g:id>new-york-jet-plane-embroidered-crewneck-sweatshirt-l</g:id>
+<g:id>new-york-jet-plane-crew-l</g:id>
 <g:item_group_id>new-york-jet-plane-embroidered-crewneck-sweatshirt</g:item_group_id>
 <g:title>New York Jet Plane Embroidered Crewneck Sweatshirt - Size L</g:title>
 <g:description>The jet — a grey airliner in profile, nose up, with white cockpit and wing accents and a black contrail behind it. This one is a small grey jet on forest green, for New York.</g:description>
@@ -13184,7 +13184,7 @@
 <g:shipping><g:country>US</g:country><g:service>Standard</g:service><g:price>4.95 USD</g:price></g:shipping>
 </item>
 <item>
-<g:id>new-york-jet-plane-embroidered-crewneck-sweatshirt-xl</g:id>
+<g:id>new-york-jet-plane-crew-xl</g:id>
 <g:item_group_id>new-york-jet-plane-embroidered-crewneck-sweatshirt</g:item_group_id>
 <g:title>New York Jet Plane Embroidered Crewneck Sweatshirt - Size XL</g:title>
 <g:description>The jet — a grey airliner in profile, nose up, with white cockpit and wing accents and a black contrail behind it. This one is a small grey jet on forest green, for New York.</g:description>
@@ -13284,7 +13284,7 @@
 <g:shipping><g:country>US</g:country><g:service>Standard</g:service><g:price>4.95 USD</g:price></g:shipping>
 </item>
 <item>
-<g:id>pittsburgh-steel-beam-embroidered-crewneck-sweatshirt-s</g:id>
+<g:id>pittsburgh-steel-beam-crew-s</g:id>
 <g:item_group_id>pittsburgh-steel-beam-embroidered-crewneck-sweatshirt</g:item_group_id>
 <g:title>Pittsburgh Steel Beam Embroidered Crewneck Sweatshirt - Size S</g:title>
 <g:description>The steel beam — a horizontal grey I-beam with black rivets and linework, straight off the mill floor. This one is a small steel beam on black, for Pittsburgh.</g:description>
@@ -13304,7 +13304,7 @@
 <g:shipping><g:country>US</g:country><g:service>Standard</g:service><g:price>4.95 USD</g:price></g:shipping>
 </item>
 <item>
-<g:id>pittsburgh-steel-beam-embroidered-crewneck-sweatshirt-m</g:id>
+<g:id>pittsburgh-steel-beam-crew-m</g:id>
 <g:item_group_id>pittsburgh-steel-beam-embroidered-crewneck-sweatshirt</g:item_group_id>
 <g:title>Pittsburgh Steel Beam Embroidered Crewneck Sweatshirt - Size M</g:title>
 <g:description>The steel beam — a horizontal grey I-beam with black rivets and linework, straight off the mill floor. This one is a small steel beam on black, for Pittsburgh.</g:description>
@@ -13324,7 +13324,7 @@
 <g:shipping><g:country>US</g:country><g:service>Standard</g:service><g:price>4.95 USD</g:price></g:shipping>
 </item>
 <item>
-<g:id>pittsburgh-steel-beam-embroidered-crewneck-sweatshirt-l</g:id>
+<g:id>pittsburgh-steel-beam-crew-l</g:id>
 <g:item_group_id>pittsburgh-steel-beam-embroidered-crewneck-sweatshirt</g:item_group_id>
 <g:title>Pittsburgh Steel Beam Embroidered Crewneck Sweatshirt - Size L</g:title>
 <g:description>The steel beam — a horizontal grey I-beam with black rivets and linework, straight off the mill floor. This one is a small steel beam on black, for Pittsburgh.</g:description>
@@ -13344,7 +13344,7 @@
 <g:shipping><g:country>US</g:country><g:service>Standard</g:service><g:price>4.95 USD</g:price></g:shipping>
 </item>
 <item>
-<g:id>pittsburgh-steel-beam-embroidered-crewneck-sweatshirt-xl</g:id>
+<g:id>pittsburgh-steel-beam-crew-xl</g:id>
 <g:item_group_id>pittsburgh-steel-beam-embroidered-crewneck-sweatshirt</g:item_group_id>
 <g:title>Pittsburgh Steel Beam Embroidered Crewneck Sweatshirt - Size XL</g:title>
 <g:description>The steel beam — a horizontal grey I-beam with black rivets and linework, straight off the mill floor. This one is a small steel beam on black, for Pittsburgh.</g:description>
@@ -13444,7 +13444,7 @@
 <g:shipping><g:country>US</g:country><g:service>Standard</g:service><g:price>4.95 USD</g:price></g:shipping>
 </item>
 <item>
-<g:id>san-francisco-gold-pan-embroidered-crewneck-sweatshirt-s</g:id>
+<g:id>san-francisco-gold-pan-crew-s</g:id>
 <g:item_group_id>san-francisco-gold-pan-embroidered-crewneck-sweatshirt</g:item_group_id>
 <g:title>San Francisco Gold Pan Embroidered Crewneck Sweatshirt - Size S</g:title>
 <g:description>The gold pan — an old gold pan filled with gold nuggets, black linework and pebbles, straight out of the '49 rush. This one is a small gold pan on red, for San Francisco.</g:description>
@@ -13464,7 +13464,7 @@
 <g:shipping><g:country>US</g:country><g:service>Standard</g:service><g:price>4.95 USD</g:price></g:shipping>
 </item>
 <item>
-<g:id>san-francisco-gold-pan-embroidered-crewneck-sweatshirt-m</g:id>
+<g:id>san-francisco-gold-pan-crew-m</g:id>
 <g:item_group_id>san-francisco-gold-pan-embroidered-crewneck-sweatshirt</g:item_group_id>
 <g:title>San Francisco Gold Pan Embroidered Crewneck Sweatshirt - Size M</g:title>
 <g:description>The gold pan — an old gold pan filled with gold nuggets, black linework and pebbles, straight out of the '49 rush. This one is a small gold pan on red, for San Francisco.</g:description>
@@ -13484,7 +13484,7 @@
 <g:shipping><g:country>US</g:country><g:service>Standard</g:service><g:price>4.95 USD</g:price></g:shipping>
 </item>
 <item>
-<g:id>san-francisco-gold-pan-embroidered-crewneck-sweatshirt-l</g:id>
+<g:id>san-francisco-gold-pan-crew-l</g:id>
 <g:item_group_id>san-francisco-gold-pan-embroidered-crewneck-sweatshirt</g:item_group_id>
 <g:title>San Francisco Gold Pan Embroidered Crewneck Sweatshirt - Size L</g:title>
 <g:description>The gold pan — an old gold pan filled with gold nuggets, black linework and pebbles, straight out of the '49 rush. This one is a small gold pan on red, for San Francisco.</g:description>
@@ -13504,7 +13504,7 @@
 <g:shipping><g:country>US</g:country><g:service>Standard</g:service><g:price>4.95 USD</g:price></g:shipping>
 </item>
 <item>
-<g:id>san-francisco-gold-pan-embroidered-crewneck-sweatshirt-xl</g:id>
+<g:id>san-francisco-gold-pan-crew-xl</g:id>
 <g:item_group_id>san-francisco-gold-pan-embroidered-crewneck-sweatshirt</g:item_group_id>
 <g:title>San Francisco Gold Pan Embroidered Crewneck Sweatshirt - Size XL</g:title>
 <g:description>The gold pan — an old gold pan filled with gold nuggets, black linework and pebbles, straight out of the '49 rush. This one is a small gold pan on red, for San Francisco.</g:description>
@@ -13764,7 +13764,7 @@
 <g:shipping><g:country>US</g:country><g:service>Standard</g:service><g:price>4.95 USD</g:price></g:shipping>
 </item>
 <item>
-<g:id>tampa-bay-pirate-ship-embroidered-crewneck-sweatshirt-s</g:id>
+<g:id>tampa-bay-pirate-ship-crew-s</g:id>
 <g:item_group_id>tampa-bay-pirate-ship-embroidered-crewneck-sweatshirt</g:item_group_id>
 <g:title>Tampa Bay Pirate Ship Embroidered Crewneck Sweatshirt - Size S</g:title>
 <g:description>The pirate ship — a galleon under full sail, old gold hull and white canvas with a small red flag flying at the mast. This one is a small pirate ship on red, for Tampa Bay.</g:description>
@@ -13784,7 +13784,7 @@
 <g:shipping><g:country>US</g:country><g:service>Standard</g:service><g:price>4.95 USD</g:price></g:shipping>
 </item>
 <item>
-<g:id>tampa-bay-pirate-ship-embroidered-crewneck-sweatshirt-m</g:id>
+<g:id>tampa-bay-pirate-ship-crew-m</g:id>
 <g:item_group_id>tampa-bay-pirate-ship-embroidered-crewneck-sweatshirt</g:item_group_id>
 <g:title>Tampa Bay Pirate Ship Embroidered Crewneck Sweatshirt - Size M</g:title>
 <g:description>The pirate ship — a galleon under full sail, old gold hull and white canvas with a small red flag flying at the mast. This one is a small pirate ship on red, for Tampa Bay.</g:description>
@@ -13804,7 +13804,7 @@
 <g:shipping><g:country>US</g:country><g:service>Standard</g:service><g:price>4.95 USD</g:price></g:shipping>
 </item>
 <item>
-<g:id>tampa-bay-pirate-ship-embroidered-crewneck-sweatshirt-l</g:id>
+<g:id>tampa-bay-pirate-ship-crew-l</g:id>
 <g:item_group_id>tampa-bay-pirate-ship-embroidered-crewneck-sweatshirt</g:item_group_id>
 <g:title>Tampa Bay Pirate Ship Embroidered Crewneck Sweatshirt - Size L</g:title>
 <g:description>The pirate ship — a galleon under full sail, old gold hull and white canvas with a small red flag flying at the mast. This one is a small pirate ship on red, for Tampa Bay.</g:description>
@@ -13824,7 +13824,7 @@
 <g:shipping><g:country>US</g:country><g:service>Standard</g:service><g:price>4.95 USD</g:price></g:shipping>
 </item>
 <item>
-<g:id>tampa-bay-pirate-ship-embroidered-crewneck-sweatshirt-xl</g:id>
+<g:id>tampa-bay-pirate-ship-crew-xl</g:id>
 <g:item_group_id>tampa-bay-pirate-ship-embroidered-crewneck-sweatshirt</g:item_group_id>
 <g:title>Tampa Bay Pirate Ship Embroidered Crewneck Sweatshirt - Size XL</g:title>
 <g:description>The pirate ship — a galleon under full sail, old gold hull and white canvas with a small red flag flying at the mast. This one is a small pirate ship on red, for Tampa Bay.</g:description>
@@ -13924,7 +13924,7 @@
 <g:shipping><g:country>US</g:country><g:service>Standard</g:service><g:price>4.95 USD</g:price></g:shipping>
 </item>
 <item>
-<g:id>tennessee-three-stars-embroidered-crewneck-sweatshirt-s</g:id>
+<g:id>tennessee-three-stars-crew-s</g:id>
 <g:item_group_id>tennessee-three-stars-embroidered-crewneck-sweatshirt</g:item_group_id>
 <g:title>Tennessee Three Stars Embroidered Crewneck Sweatshirt - Size S</g:title>
 <g:description>The three stars — three white stars in a navy ring, straight off the Tennessee state flag. This one is a small three-star emblem on red, for Tennessee.</g:description>
@@ -13944,7 +13944,7 @@
 <g:shipping><g:country>US</g:country><g:service>Standard</g:service><g:price>4.95 USD</g:price></g:shipping>
 </item>
 <item>
-<g:id>tennessee-three-stars-embroidered-crewneck-sweatshirt-m</g:id>
+<g:id>tennessee-three-stars-crew-m</g:id>
 <g:item_group_id>tennessee-three-stars-embroidered-crewneck-sweatshirt</g:item_group_id>
 <g:title>Tennessee Three Stars Embroidered Crewneck Sweatshirt - Size M</g:title>
 <g:description>The three stars — three white stars in a navy ring, straight off the Tennessee state flag. This one is a small three-star emblem on red, for Tennessee.</g:description>
@@ -13964,7 +13964,7 @@
 <g:shipping><g:country>US</g:country><g:service>Standard</g:service><g:price>4.95 USD</g:price></g:shipping>
 </item>
 <item>
-<g:id>tennessee-three-stars-embroidered-crewneck-sweatshirt-l</g:id>
+<g:id>tennessee-three-stars-crew-l</g:id>
 <g:item_group_id>tennessee-three-stars-embroidered-crewneck-sweatshirt</g:item_group_id>
 <g:title>Tennessee Three Stars Embroidered Crewneck Sweatshirt - Size L</g:title>
 <g:description>The three stars — three white stars in a navy ring, straight off the Tennessee state flag. This one is a small three-star emblem on red, for Tennessee.</g:description>
@@ -13984,7 +13984,7 @@
 <g:shipping><g:country>US</g:country><g:service>Standard</g:service><g:price>4.95 USD</g:price></g:shipping>
 </item>
 <item>
-<g:id>tennessee-three-stars-embroidered-crewneck-sweatshirt-xl</g:id>
+<g:id>tennessee-three-stars-crew-xl</g:id>
 <g:item_group_id>tennessee-three-stars-embroidered-crewneck-sweatshirt</g:item_group_id>
 <g:title>Tennessee Three Stars Embroidered Crewneck Sweatshirt - Size XL</g:title>
 <g:description>The three stars — three white stars in a navy ring, straight off the Tennessee state flag. This one is a small three-star emblem on red, for Tennessee.</g:description>
@@ -14084,7 +14084,7 @@
 <g:shipping><g:country>US</g:country><g:service>Standard</g:service><g:price>4.95 USD</g:price></g:shipping>
 </item>
 <item>
-<g:id>washington-monument-embroidered-crewneck-sweatshirt-s</g:id>
+<g:id>washington-monument-crew-s</g:id>
 <g:item_group_id>washington-monument-embroidered-crewneck-sweatshirt</g:item_group_id>
 <g:title>Washington Monument Embroidered Crewneck Sweatshirt - Size S</g:title>
 <g:description>The monument — a tall grey obelisk with pink cherry blossoms at its base, standing on a black ground line. This one is a small monument on maroon, for Washington.</g:description>
@@ -14104,7 +14104,7 @@
 <g:shipping><g:country>US</g:country><g:service>Standard</g:service><g:price>4.95 USD</g:price></g:shipping>
 </item>
 <item>
-<g:id>washington-monument-embroidered-crewneck-sweatshirt-m</g:id>
+<g:id>washington-monument-crew-m</g:id>
 <g:item_group_id>washington-monument-embroidered-crewneck-sweatshirt</g:item_group_id>
 <g:title>Washington Monument Embroidered Crewneck Sweatshirt - Size M</g:title>
 <g:description>The monument — a tall grey obelisk with pink cherry blossoms at its base, standing on a black ground line. This one is a small monument on maroon, for Washington.</g:description>
@@ -14124,7 +14124,7 @@
 <g:shipping><g:country>US</g:country><g:service>Standard</g:service><g:price>4.95 USD</g:price></g:shipping>
 </item>
 <item>
-<g:id>washington-monument-embroidered-crewneck-sweatshirt-l</g:id>
+<g:id>washington-monument-crew-l</g:id>
 <g:item_group_id>washington-monument-embroidered-crewneck-sweatshirt</g:item_group_id>
 <g:title>Washington Monument Embroidered Crewneck Sweatshirt - Size L</g:title>
 <g:description>The monument — a tall grey obelisk with pink cherry blossoms at its base, standing on a black ground line. This one is a small monument on maroon, for Washington.</g:description>
@@ -14144,7 +14144,7 @@
 <g:shipping><g:country>US</g:country><g:service>Standard</g:service><g:price>4.95 USD</g:price></g:shipping>
 </item>
 <item>
-<g:id>washington-monument-embroidered-crewneck-sweatshirt-xl</g:id>
+<g:id>washington-monument-crew-xl</g:id>
 <g:item_group_id>washington-monument-embroidered-crewneck-sweatshirt</g:item_group_id>
 <g:title>Washington Monument Embroidered Crewneck Sweatshirt - Size XL</g:title>
 <g:description>The monument — a tall grey obelisk with pink cherry blossoms at its base, standing on a black ground line. This one is a small monument on maroon, for Washington.</g:description>
@@ -15924,7 +15924,7 @@
 <g:shipping><g:country>US</g:country><g:service>Standard</g:service><g:price>4.95 USD</g:price></g:shipping>
 </item>
 <item>
-<g:id>charleston-bridge-embroidered-crewneck-sweatshirt-s</g:id>
+<g:id>charleston-bridge-crew-s</g:id>
 <g:item_group_id>charleston-bridge-embroidered-crewneck-sweatshirt</g:item_group_id>
 <g:title>Charleston Bridge Embroidered Crewneck Sweatshirt - Size S</g:title>
 <g:description>The Ravenel Bridge — Charleston's cable-stayed span over the Cooper River, its twin diamond towers standing over the harbor since 2005. This one is a small cream bridge on garnet, for the Holy City.</g:description>
@@ -15944,7 +15944,7 @@
 <g:shipping><g:country>US</g:country><g:service>Standard</g:service><g:price>4.95 USD</g:price></g:shipping>
 </item>
 <item>
-<g:id>charleston-bridge-embroidered-crewneck-sweatshirt-m</g:id>
+<g:id>charleston-bridge-crew-m</g:id>
 <g:item_group_id>charleston-bridge-embroidered-crewneck-sweatshirt</g:item_group_id>
 <g:title>Charleston Bridge Embroidered Crewneck Sweatshirt - Size M</g:title>
 <g:description>The Ravenel Bridge — Charleston's cable-stayed span over the Cooper River, its twin diamond towers standing over the harbor since 2005. This one is a small cream bridge on garnet, for the Holy City.</g:description>
@@ -15964,7 +15964,7 @@
 <g:shipping><g:country>US</g:country><g:service>Standard</g:service><g:price>4.95 USD</g:price></g:shipping>
 </item>
 <item>
-<g:id>charleston-bridge-embroidered-crewneck-sweatshirt-l</g:id>
+<g:id>charleston-bridge-crew-l</g:id>
 <g:item_group_id>charleston-bridge-embroidered-crewneck-sweatshirt</g:item_group_id>
 <g:title>Charleston Bridge Embroidered Crewneck Sweatshirt - Size L</g:title>
 <g:description>The Ravenel Bridge — Charleston's cable-stayed span over the Cooper River, its twin diamond towers standing over the harbor since 2005. This one is a small cream bridge on garnet, for the Holy City.</g:description>
@@ -15984,7 +15984,7 @@
 <g:shipping><g:country>US</g:country><g:service>Standard</g:service><g:price>4.95 USD</g:price></g:shipping>
 </item>
 <item>
-<g:id>charleston-bridge-embroidered-crewneck-sweatshirt-xl</g:id>
+<g:id>charleston-bridge-crew-xl</g:id>
 <g:item_group_id>charleston-bridge-embroidered-crewneck-sweatshirt</g:item_group_id>
 <g:title>Charleston Bridge Embroidered Crewneck Sweatshirt - Size XL</g:title>
 <g:description>The Ravenel Bridge — Charleston's cable-stayed span over the Cooper River, its twin diamond towers standing over the harbor since 2005. This one is a small cream bridge on garnet, for the Holy City.</g:description>
