@@ -3,7 +3,7 @@
 // into this file, the frontend, or chat. Set SQUARE_ACCESS_TOKEN as a
 // Cloudflare Worker secret, and SQUARE_LOCATION_ID as a variable/secret.
 // Launch scope: $24.99 tees and $48.99 crewnecks (59 icon/city designs;
-// outlines are tee-only), sizes S/M/L/XL, $4.95 flat shipping per order,
+// outlines are tee-only), sizes S/M/L/XL, $8.85 flat shipping per order,
 // no sales tax, email via Square receipts + seller notifications and an
 // optional EMAIL_WEBHOOK_URL order-summary hook. Database order storage
 // is deferred; the returned orderRecord is structured so it can be saved
@@ -14,7 +14,7 @@ const SIZES = new Set(['S','M','L','XL']);
 const COLORS = new Set(['True Navy','Midnight','Navy','Denim','Sapphire','Royal Caribe','Blue Jean','Mystic Blue','Carolina Blue','Jade Dome','Royal','Emerald','Moss','Island Green','Forest','Crimson','Red','Brick','Wine','Berry','Maroon','Purple','Terracotta','Yam','Burnt Orange','Paprika','Black','Pepper','Graphite','Espresso','Dark Chocolate','Cream','Sand']);
 const UNIT_PRICE_CENTS = 2499;
 const CREWNECK_PRICE_CENTS = 4899;
-const SHIPPING_CENTS = 495;
+const SHIPPING_CENTS = 885;
 const TAX_CENTS = 0;
 const ALLOWED_ORIGINS = new Set(['https://heartsidestitch.com','https://www.heartsidestitch.com']);
 const corsHeaders = (origin) => ({'Access-Control-Allow-Origin': ALLOWED_ORIGINS.has(origin) ? origin : 'https://heartsidestitch.com','Access-Control-Allow-Methods':'POST, OPTIONS, GET','Access-Control-Allow-Headers':'Content-Type','Vary':'Origin','Content-Type':'application/json','Cache-Control':'no-store'});
