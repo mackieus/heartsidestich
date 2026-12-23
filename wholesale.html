@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Wholesale — Heartside Stitch</title>
+<meta name="description" content="Wholesale embroidered apparel from Heartside Stitch: place-inspired tees $15 and crewnecks $25 for gift shops, boutiques, and visitor centers. Made to order in 7–10 business days.">
+<style>
+body{font-family:Georgia,serif;max-width:720px;margin:40px auto;padding:0 20px;color:#222;line-height:1.6}
+h1{font-size:28px}
+h2{font-size:21px;margin-top:32px}
+a{color:#7a3b2e}
+table.terms{border-collapse:collapse;margin:16px 0}
+table.terms th,table.terms td{border:1px solid #ccc;padding:6px 14px;text-align:left}
+table.terms th{background:#f5efe9}
+label{display:block;margin:14px 0 4px;font-weight:bold}
+input[type=text],input[type=email],input[type=number],select,textarea{font-family:Georgia,serif;font-size:16px;padding:7px;border:1px solid #bbb;border-radius:4px;width:100%;box-sizing:border-box}
+textarea{min-height:80px}
+.item-row{display:flex;flex-wrap:wrap;gap:8px;align-items:flex-end;margin:10px 0;padding:10px;border:1px solid #ddd;border-radius:6px;background:#fcfaf7}
+.item-row .fld{display:flex;flex-direction:column}
+.item-row label{margin:0 0 3px;font-size:13px}
+.item-row .design{flex:2 1 200px}
+.item-row .garment{flex:1 1 130px}
+.item-row .size{flex:0 1 80px}
+.item-row .qty{flex:0 1 80px}
+.item-row .rowtotal{flex:0 1 90px;font-size:15px;padding-bottom:8px}
+button{font-family:Georgia,serif;cursor:pointer}
+.btn{background:#7a3b2e;color:#fff;border:none;padding:10px 20px;font-size:16px;border-radius:4px}
+.btn:hover{background:#633022}
+.btn-small{background:#fff;color:#7a3b2e;border:1px solid #7a3b2e;padding:6px 12px;font-size:14px;border-radius:4px}
+.remove-btn{background:none;border:none;color:#a33;font-size:18px;line-height:1;padding:0 4px 8px}
+.totals{margin:18px 0;font-size:17px}
+.totals div{display:flex;justify-content:space-between;max-width:340px}
+.totals .grand{font-weight:bold;border-top:1px solid #999;padding-top:6px;margin-top:6px}
+.warn{color:#a33;font-size:14px;flex-basis:100%}
+#form-message{margin:16px 0;padding:12px;border-radius:4px;display:none}
+#form-message.ok{display:block;background:#eef6ee;border:1px solid #7a9a7a}
+#form-message.err{display:block;background:#fbeaea;border:1px solid #c08080}
+.hint{font-size:14px;color:#555;font-weight:normal}
+</style></head>
+<body><h1>Wholesale</h1>
+<p>Heartside Stitch makes place-inspired embroidered apparel — a small left-chest emblem, stitched in thread, not printed — for gift shops, boutiques, and visitor centers. Every piece is made to order: please allow <strong>7–10 business days</strong> for production, plus transit time. Our retail shop is <strong>rated 5.0 on Etsy</strong>.</p>
+
+<h2>Terms</h2>
+<table class="terms">
+<tr><th>Tees</th><td>$15 each (retail $24.99)</td></tr>
+<tr><th>Crewneck sweatshirts</th><td>$25 each (retail $48.99)</td></tr>
+<tr><th>Opening order minimum</th><td>$150</td></tr>
+<tr><th>Reorder minimum</th><td>$100</td></tr>
+<tr><th>Sizes</th><td>S / M / L / XL</td></tr>
+<tr><th>Shipping (US)</th><td>$8.85 for the first item + $2.50 per additional item</td></tr>
+<tr><th>Samples</th><td>One sample tee on request — just ask in the notes below</td></tr>
+</table>
+
+<h2>How it works</h2>
+<ol>
+<li>Submit the order form below.</li>
+<li>We reply within <strong>one business day</strong> with a Square invoice you can pay by card.</li>
+<li>Production starts as soon as the invoice is paid.</li>
+</ol>
+<p>Returning stores: you can request <strong>net-30 terms</strong> in the notes field.</p>
+
+<h2>Order form</h2>
+<form id="wholesale-form" novalidate>
+<label for="store">Store name *</label>
+<input type="text" id="store" required>
+<label for="contact">Contact name *</label>
+<input type="text" id="contact" required>
+<label for="email">Email *</label>
+<input type="email" id="email" required>
+<label for="address">Ship-to address *</label>
+<textarea id="address" required></textarea>
+<label for="resale">Resale certificate / tax ID <span class="hint">(optional — for your first order)</span></label>
+<input type="text" id="resale">
+<label for="order-type">Order type *</label>
+<select id="order-type">
+<option value="opening">Opening order — $150 minimum</option>
+<option value="reorder">Reorder — $100 minimum</option>
+</select>
+
+<h2>Items</h2>
+<div id="items"></div>
+<p><button type="button" class="btn-small" id="add-item">+ Add an item</button></p>
+<div class="totals">
+<div><span>Subtotal</span><span id="t-subtotal">$0.00</span></div>
+<div><span>Shipping</span><span id="t-shipping">$0.00</span></div>
+<div class="grand"><span>Total</span><span id="t-total">$0.00</span></div>
+</div>
+<p class="hint" id="min-note"></p>
+
+<label for="notes">Notes <span class="hint">(sample requests, net-30 requests, anything else)</span></label>
+<textarea id="notes"></textarea>
+<p><button type="submit" class="btn" id="submit-btn">Send order request</button></p>
+<div id="form-message" role="status"></div>
+</form>
+
+<p>Prefer to order through Faire? Find us on <a href="https://heartsidestitch.faire.com">Faire Direct</a>.</p>
+<p>Questions: <a href="mailto:heartsidestitch@gmail.com">heartsidestitch@gmail.com</a></p>
+<p><a href="/faq.html">FAQ</a> · <a href="/returns.html">Shipping &amp; Returns</a> · <a href="/privacy.html">Privacy Policy</a> · <a href="/terms.html">Terms of Service</a></p>
+<p><a href="https://heartsidestitch.com/">← Back to Heartside Stitch</a></p>
+
+<script>
+"use strict";
+var DESIGNS = [{"name": "Alabama State Outline", "crew": false}, {"name": "Alabama Yellowhammer", "crew": true}, {"name": "Alaska Salmon", "crew": true}, {"name": "Alaska State Outline", "crew": false}, {"name": "Arizona Cardinal", "crew": true}, {"name": "Arizona Saguaro Cactus", "crew": true}, {"name": "Arizona State Outline", "crew": false}, {"name": "Arkansas Diamond", "crew": true}, {"name": "Arkansas State Outline", "crew": false}, {"name": "Atlanta Falcon", "crew": true}, {"name": "Baltimore Raven", "crew": true}, {"name": "Buffalo Bill", "crew": true}, {"name": "California Golden Poppy", "crew": true}, {"name": "California State Outline", "crew": false}, {"name": "Carolina Panther", "crew": true}, {"name": "Charleston Bridge", "crew": true}, {"name": "Charlotte Crown", "crew": true}, {"name": "Chicago Bear", "crew": true}, {"name": "Cincinnati Bengal", "crew": true}, {"name": "Cleveland Brown", "crew": true}, {"name": "Colorado Rocky Mountain", "crew": true}, {"name": "Colorado State Outline", "crew": false}, {"name": "Connecticut State Outline", "crew": false}, {"name": "Connecticut Whale", "crew": true}, {"name": "Dallas Cowboy", "crew": true}, {"name": "Delaware Blue Hen", "crew": true}, {"name": "Delaware State Outline", "crew": false}, {"name": "Denver Blucifer", "crew": true}, {"name": "Denver Bronco", "crew": true}, {"name": "Detroit Lion", "crew": true}, {"name": "Florida Orange", "crew": true}, {"name": "Florida State Outline", "crew": false}, {"name": "Georgia Peach", "crew": true}, {"name": "Georgia State Outline", "crew": false}, {"name": "Green Bay Packer", "crew": true}, {"name": "Hawaii Hibiscus", "crew": true}, {"name": "Hawaii State Outline", "crew": false}, {"name": "Houston Texan", "crew": true}, {"name": "Idaho Potato", "crew": true}, {"name": "Idaho State Outline", "crew": false}, {"name": "Illinois Bean", "crew": true}, {"name": "Illinois State Outline", "crew": false}, {"name": "Indiana Checkered Flag", "crew": true}, {"name": "Indiana State Outline", "crew": false}, {"name": "Indianapolis Colt", "crew": true}, {"name": "Iowa Corn", "crew": true}, {"name": "Iowa State Outline", "crew": false}, {"name": "Jacksonville Jaguar", "crew": true}, {"name": "Kansas City Chief", "crew": true}, {"name": "Kansas State Outline", "crew": false}, {"name": "Kansas Sunflower", "crew": true}, {"name": "Kentucky Racing Horse", "crew": true}, {"name": "Kentucky State Outline", "crew": false}, {"name": "Las Vegas Dice", "crew": true}, {"name": "Las Vegas Raider", "crew": true}, {"name": "Los Angeles Charger", "crew": true}, {"name": "Los Angeles Ram", "crew": true}, {"name": "Louisiana Fleur-de-lis", "crew": true}, {"name": "Louisiana State Outline", "crew": false}, {"name": "Maine Lobster", "crew": true}, {"name": "Maine State Outline", "crew": false}, {"name": "Maryland Blue Crab", "crew": true}, {"name": "Maryland State Outline", "crew": false}, {"name": "Massachusetts Lighthouse", "crew": true}, {"name": "Massachusetts State Outline", "crew": false}, {"name": "Miami Dolphin", "crew": true}, {"name": "Michigan Great Lakes", "crew": true}, {"name": "Michigan State Outline", "crew": false}, {"name": "Minnesota Loon", "crew": true}, {"name": "Minnesota State Outline", "crew": false}, {"name": "Minnesota Viking", "crew": true}, {"name": "Mississippi Magnolia", "crew": true}, {"name": "Mississippi State Outline", "crew": false}, {"name": "Missouri Gateway Arch", "crew": true}, {"name": "Missouri State Outline", "crew": false}, {"name": "Montana State Outline", "crew": false}, {"name": "Montana Trout", "crew": true}, {"name": "Nebraska Sandhill Crane", "crew": true}, {"name": "Nebraska State Outline", "crew": false}, {"name": "Nevada Silver Star", "crew": true}, {"name": "Nevada State Outline", "crew": false}, {"name": "New England Patriot", "crew": true}, {"name": "New Hampshire Old Man", "crew": true}, {"name": "New Hampshire State Outline", "crew": false}, {"name": "New Jersey Goldfinch", "crew": true}, {"name": "New Jersey State Outline", "crew": false}, {"name": "New Mexico State Outline", "crew": false}, {"name": "New Mexico Zia Sun", "crew": true}, {"name": "New Orleans Saint", "crew": true}, {"name": "New York Giant", "crew": true}, {"name": "New York Jet", "crew": true}, {"name": "New York State Outline", "crew": false}, {"name": "New York Statue of Liberty", "crew": true}, {"name": "North Carolina Cardinal", "crew": true}, {"name": "North Carolina State Outline", "crew": false}, {"name": "North Dakota State Outline", "crew": false}, {"name": "North Dakota Wheat Sheaf", "crew": true}, {"name": "Ohio Buckeye", "crew": true}, {"name": "Ohio State Outline", "crew": false}, {"name": "Oklahoma Oil Rig", "crew": true}, {"name": "Oklahoma State Outline", "crew": false}, {"name": "Oregon Douglas Fir", "crew": true}, {"name": "Oregon State Outline", "crew": false}, {"name": "Outer Banks Lighthouse", "crew": true}, {"name": "Pennsylvania Liberty Bell", "crew": true}, {"name": "Pennsylvania State Outline", "crew": false}, {"name": "Philadelphia Eagle", "crew": true}, {"name": "Pittsburgh Steeler", "crew": true}, {"name": "Raleigh Acorn", "crew": true}, {"name": "Rhode Island Anchor", "crew": true}, {"name": "Rhode Island State Outline", "crew": false}, {"name": "San Francisco 49er", "crew": true}, {"name": "San Francisco Golden Gate", "crew": true}, {"name": "Seattle Seahawk", "crew": true}, {"name": "South Carolina Palmetto", "crew": true}, {"name": "South Carolina State Outline", "crew": false}, {"name": "South Dakota Rushmore", "crew": true}, {"name": "South Dakota State Outline", "crew": false}, {"name": "Tampa Bay Buccaneer", "crew": true}, {"name": "Tennessee Guitar", "crew": true}, {"name": "Tennessee State Outline", "crew": false}, {"name": "Tennessee Titan", "crew": true}, {"name": "Texas Armadillo", "crew": true}, {"name": "Texas State Outline", "crew": false}, {"name": "Utah Arch", "crew": true}, {"name": "Utah State Outline", "crew": false}, {"name": "Vermont Maple Leaf", "crew": true}, {"name": "Vermont State Outline", "crew": false}, {"name": "Virginia Dogwood", "crew": true}, {"name": "Virginia State Outline", "crew": false}, {"name": "Washington Commander", "crew": true}, {"name": "Washington Rainier", "crew": true}, {"name": "Washington State Outline", "crew": false}, {"name": "West Virginia Ridge", "crew": true}, {"name": "West Virginia State Outline", "crew": false}, {"name": "Wisconsin Cheese", "crew": true}, {"name": "Wisconsin State Outline", "crew": false}, {"name": "Wyoming Geyser", "crew": true}, {"name": "Wyoming State Outline", "crew": false}];
+var PRICES = { tee: 15, crewneck: 25 };
+var SHIP_FIRST = 8.85, SHIP_ADD = 2.50;
+var MINIMUMS = { opening: 150, reorder: 100 };
+var ENDPOINT = "https://formsubmit.co/ajax/2d9cae88af77aaf52a94ca20fe54136f";
+
+var itemsEl = document.getElementById("items");
+
+function money(n) { return "$" + n.toFixed(2); }
+
+function designOptions() {
+  var html = "";
+  for (var i = 0; i < DESIGNS.length; i++) {
+    html += '<option value="' + i + '">' + DESIGNS[i].name + "</option>";
+  }
+  return html;
+}
+
+function addRow() {
+  var row = document.createElement("div");
+  row.className = "item-row";
+  row.innerHTML =
+    '<div class="fld design"><label>Design</label><select class="f-design">' + designOptions() + "</select></div>" +
+    '<div class="fld garment"><label>Garment</label><select class="f-garment">' +
+    '<option value="tee">Tee — $15</option><option value="crewneck">Crewneck — $25</option></select></div>' +
+    '<div class="fld size"><label>Size</label><select class="f-size">' +
+    "<option>S</option><option>M</option><option>L</option><option>XL</option></select></div>" +
+    '<div class="fld qty"><label>Qty</label><input type="number" class="f-qty" min="1" max="999" value="6"></div>' +
+    '<div class="rowtotal"></div>' +
+    '<button type="button" class="remove-btn" title="Remove item" aria-label="Remove item">&times;</button>' +
+    '<div class="warn" style="display:none"></div>';
+  row.querySelector(".remove-btn").addEventListener("click", function () {
+    row.parentNode.removeChild(row);
+    recalc();
+  });
+  var fields = row.querySelectorAll("select,input");
+  for (var i = 0; i < fields.length; i++) {
+    fields[i].addEventListener("change", recalc);
+    fields[i].addEventListener("input", recalc);
+  }
+  itemsEl.appendChild(row);
+  recalc();
+}
+
+function rowData(row) {
+  var d = DESIGNS[parseInt(row.querySelector(".f-design").value, 10)];
+  var garment = row.querySelector(".f-garment").value;
+  var size = row.querySelector(".f-size").value;
+  var qty = parseInt(row.querySelector(".f-qty").value, 10);
+  if (isNaN(qty) || qty < 1) qty = 0;
+  var unavailable = garment === "crewneck" && !d.crew;
+  return { design: d, garment: garment, size: size, qty: qty, unavailable: unavailable,
+           line: unavailable ? 0 : PRICES[garment] * qty };
+}
+
+function collect() {
+  var rows = itemsEl.querySelectorAll(".item-row");
+  var items = [], subtotal = 0, totalQty = 0;
+  for (var i = 0; i < rows.length; i++) {
+    var r = rowData(rows[i]);
+    var warn = rows[i].querySelector(".warn");
+    var totalEl = rows[i].querySelector(".rowtotal");
+    if (r.unavailable) {
+      warn.textContent = "Crewneck not available for this design — pick the tee or another design.";
+      warn.style.display = "block";
+      totalEl.textContent = "";
+      continue;
+    }
+    warn.style.display = "none";
+    totalEl.textContent = r.qty > 0 ? money(r.line) : "";
+    if (r.qty > 0) {
+      items.push(r);
+      subtotal += r.line;
+      totalQty += r.qty;
+    }
+  }
+  var shipping = totalQty > 0 ? SHIP_FIRST + SHIP_ADD * (totalQty - 1) : 0;
+  return { items: items, subtotal: subtotal, shipping: shipping, total: subtotal + shipping };
+}
+
+function recalc() {
+  var c = collect();
+  document.getElementById("t-subtotal").textContent = money(c.subtotal);
+  document.getElementById("t-shipping").textContent = money(c.shipping);
+  document.getElementById("t-total").textContent = money(c.total);
+  var type = document.getElementById("order-type").value;
+  document.getElementById("min-note").textContent =
+    "Minimum for this order type: " + money(MINIMUMS[type]) + " subtotal.";
+}
+
+function showMessage(ok, text) {
+  var m = document.getElementById("form-message");
+  m.className = ok ? "ok" : "err";
+  m.textContent = text;
+}
+
+document.getElementById("add-item").addEventListener("click", addRow);
+document.getElementById("order-type").addEventListener("change", recalc);
+addRow();
+
+document.getElementById("wholesale-form").addEventListener("submit", function (ev) {
+  ev.preventDefault();
+  var store = document.getElementById("store").value.trim();
+  var contact = document.getElementById("contact").value.trim();
+  var email = document.getElementById("email").value.trim();
+  var address = document.getElementById("address").value.trim();
+  if (!store || !contact || !email || !address) {
+    showMessage(false, "Please fill in store name, contact name, email, and ship-to address.");
+    return;
+  }
+  if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) {
+    showMessage(false, "That email address doesn't look right — please check it.");
+    return;
+  }
+  var c = collect();
+  var type = document.getElementById("order-type").value;
+  if (c.items.length === 0) {
+    showMessage(false, "Please add at least one available item to your order.");
+    return;
+  }
+  if (c.subtotal < MINIMUMS[type]) {
+    showMessage(false, "Subtotal " + money(c.subtotal) + " is below the " + money(MINIMUMS[type]) +
+      " minimum for this order type. Please add more items.");
+    return;
+  }
+  var lines = [];
+  for (var i = 0; i < c.items.length; i++) {
+    var r = c.items[i];
+    lines.push(r.qty + " \u00d7 " + r.design.name + " (" +
+      (r.garment === "tee" ? "Tee" : "Crewneck") + ", " + r.size + ") \u2014 " + money(r.line));
+  }
+  var payload = {
+    _subject: "Wholesale order request \u2014 " + store,
+    store: store,
+    contact: contact,
+    email: email,
+    address: address,
+    resale_certificate: document.getElementById("resale").value.trim(),
+    order_type: type === "opening" ? "Opening order ($150 min)" : "Reorder ($100 min)",
+    items: lines.join("\n"),
+    subtotal: money(c.subtotal),
+    shipping: money(c.shipping),
+    total: money(c.total),
+    notes: document.getElementById("notes").value.trim()
+  };
+  var btn = document.getElementById("submit-btn");
+  btn.disabled = true;
+  btn.textContent = "Sending…";
+  fetch(ENDPOINT, {
+    method: "POST",
+    headers: { "Content-Type": "application/json", "Accept": "application/json" },
+    body: JSON.stringify(payload)
+  }).then(function (resp) {
+    if (!resp.ok) throw new Error("send failed");
+    showMessage(true, "Sent \u2014 we will reply within one business day with your Square invoice.");
+    btn.textContent = "Sent";
+  }).catch(function () {
+    showMessage(false, "Something went wrong sending the form. Please email your order to heartsidestitch@gmail.com and we'll take it from there.");
+    btn.disabled = false;
+    btn.textContent = "Send order request";
+  });
+});
+</script>
+</body></html>
