@@ -56,6 +56,8 @@ textarea{min-height:80px}
 .item-row .size{flex:0 1 80px}
 .item-row .qty{flex:0 1 80px}
 .item-row .rowtotal{flex:0 1 90px;font-size:15px;font-weight:700;color:var(--navy);padding-bottom:10px}
+.item-row .thumb{flex:0 0 72px;align-self:center;width:72px;height:72px;border:1px solid var(--line);border-radius:8px;background:var(--cream);overflow:hidden}
+.item-row .thumb img{width:100%;height:100%;object-fit:cover;display:block}
 .btn{background:var(--red);color:#fff;border:none;padding:13px 22px;font-size:12px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;border-radius:8px}
 .btn:hover{background:#a52f35}
 .btn-small{background:#fff;color:var(--navy);border:1px solid var(--navy);padding:9px 14px;font-size:12px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;border-radius:8px}
@@ -327,6 +329,31 @@ var ENDPOINT = "https://formsubmit.co/ajax/2d9cae88af77aaf52a94ca20fe54136f";
 
 var itemsEl = document.getElementById("items");
 
+var DESIGN_IMGS = {};
+(function () {
+  var cards = document.querySelectorAll("a.product");
+  for (var i = 0; i < cards.length; i++) {
+    var nm = cards[i].querySelector(".product-name");
+    var im = cards[i].querySelector(".product-art img");
+    if (nm && im) DESIGN_IMGS[nm.textContent] = im.getAttribute("src");
+  }
+})();
+
+function updateThumb(row) {
+  var img = row.querySelector(".f-thumb");
+  var d = DESIGNS[parseInt(row.querySelector(".f-design").value, 10)];
+  var src = d ? DESIGN_IMGS[d.name] : null;
+  if (src) {
+    img.setAttribute("src", src);
+    img.setAttribute("alt", "Embroidered " + d.name + " shirt");
+    img.style.display = "block";
+  } else {
+    img.removeAttribute("src");
+    img.setAttribute("alt", "");
+    img.style.display = "none";
+  }
+}
+
 function money(n) { return "$" + n.toFixed(2); }
 
 function designOptions() {
@@ -341,6 +368,7 @@ function addRow() {
   var row = document.createElement("div");
   row.className = "item-row";
   row.innerHTML =
+    '<div class="thumb"><img class="f-thumb" alt=""></div>' +
     '<div class="fld design"><label>Design</label><select class="f-design">' + designOptions() + "</select></div>" +
     '<div class="fld garment"><label>Garment</label><select class="f-garment">' +
     '<option value="tee">Tee — $15</option><option value="crewneck">Crewneck — $25</option></select></div>' +
@@ -359,7 +387,9 @@ function addRow() {
     fields[i].addEventListener("change", recalc);
     fields[i].addEventListener("input", recalc);
   }
+  row.querySelector(".f-design").addEventListener("change", function () { updateThumb(row); });
   itemsEl.appendChild(row);
+  updateThumb(row);
   recalc();
 }
 
