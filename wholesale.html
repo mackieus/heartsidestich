@@ -78,6 +78,13 @@ textarea{min-height:80px}
 .btn:hover{background:#a52f35}
 .btn-small{background:#fff;color:var(--navy);border:1px solid var(--navy);padding:9px 14px;font-size:12px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;border-radius:8px}
 .remove-btn{background:none;border:none;color:#a33;font-size:18px;line-height:1;padding:0 4px 10px}
+.addr-row{display:grid;grid-template-columns:2fr .6fr 1fr;gap:12px}
+.pay-box{border:1px solid var(--line);border-top:4px solid var(--red);background:#fff;padding:20px;margin-top:26px}
+.pay-head{font-family:'Fraunces',Georgia,serif;font-size:20px;color:var(--navy);margin:0 0 6px}
+#ws-card{min-height:52px;margin:12px 0}
+#pay-message{margin-top:10px;font-size:14px}
+#pay-message.err{color:var(--red)}
+#pay-confirmation{border:1px solid var(--line);background:#fff;padding:24px;margin-top:20px}
 .totals{margin:18px 0 6px;font-size:16px;max-width:360px}
 .totals div{display:flex;justify-content:space-between;padding:3px 0}
 .totals .grand{font-weight:800;color:var(--navy);border-top:1px solid #999;padding-top:8px;margin-top:6px;font-size:18px}
@@ -92,6 +99,11 @@ footer{padding:38px 0;border-top:4px solid var(--red);margin-top:30px}
 .footer-links a:hover{color:var(--red)}
 .footer-small{font-size:12px;color:#677080;width:100%}
 @media(max-width:760px){.term-cards{grid-template-columns:repeat(2,minmax(0,1fr))}.navlinks{display:none}table.terms th{width:150px}}
+
+/* Brand identity — match homepage */
+.brand{gap:10px;letter-spacing:.12em;font-family:'Fraunces',Georgia,serif;font-weight:600;font-size:15px}
+.brand-wordmark small{font-size:10px}
+@media(max-width:760px){.brand{font-size:12px}.brand-wordmark small{font-size:8px}}
 </style></head>
 <body>
 <div class="announcement">Thoughtfully embroidered in the spirit of the places we love &middot; Wholesale</div>
@@ -128,8 +140,8 @@ footer{padding:38px 0;border-top:4px solid var(--red);margin-top:30px}
 <h2>How it works</h2>
 <ol class="steps">
 <li>Submit the order form below.</li>
-<li>We reply within <strong>one business day</strong> with a Square invoice you can pay by card.</li>
-<li>Production starts as soon as the invoice is paid.</li>
+<li>Pay by card right on this page and production starts as soon as your payment clears.</li>
+<li>Prefer an invoice? Send the order request instead and we reply within <strong>one business day</strong> with a Square invoice.</li>
 </ol>
 <p>Returning stores: you can request <strong>net-30 terms</strong> in the notes field.</p>
 </section>
@@ -309,8 +321,15 @@ footer{padding:38px 0;border-top:4px solid var(--red);margin-top:30px}
 <input type="text" id="contact" required>
 <label for="email">Email *</label>
 <input type="email" id="email" required>
-<label for="address">Ship-to address *</label>
-<textarea id="address" required></textarea>
+<label for="address1">Ship-to street address *</label>
+<input type="text" id="address1" autocomplete="shipping address-line1" required>
+<label for="address2">Apartment / suite <span class="hint">(optional)</span></label>
+<input type="text" id="address2" autocomplete="shipping address-line2">
+<div class="addr-row">
+<div><label for="city">City *</label><input type="text" id="city" autocomplete="shipping address-level2" required></div>
+<div><label for="state">State *</label><input type="text" id="state" maxlength="2" style="text-transform:uppercase" autocomplete="shipping address-level1" required></div>
+<div><label for="zip">ZIP code *</label><input type="text" id="zip" inputmode="numeric" autocomplete="shipping postal-code" required></div>
+</div>
 <label for="resale">Resale certificate / tax ID <span class="hint">(optional — for your first order)</span></label>
 <input type="text" id="resale">
 <label for="order-type">Order type *</label>
@@ -333,9 +352,23 @@ footer{padding:38px 0;border-top:4px solid var(--red);margin-top:30px}
 
 <label for="notes">Notes <span class="hint">(sample requests, net-30 requests, anything else)</span></label>
 <textarea id="notes"></textarea>
+<div class="pay-box">
+<h3 class="pay-head">Pay now &mdash; skip the invoice</h3>
+<p class="hint">Pay by card and your order goes straight into production. Payments are processed securely by Square.</p>
+<div id="ws-card"></div>
+<p><button type="button" class="btn" id="pay-btn">Pay now</button></p>
+<div id="pay-message" role="status"></div>
+</div>
+<p class="hint" style="margin-top:18px">Prefer an invoice, or want net-30 terms? Send the request instead:</p>
 <p><button type="submit" class="btn" id="submit-btn">Send order request</button></p>
 <div id="form-message" role="status"></div>
 </form>
+<div id="pay-confirmation" hidden>
+<h2>Order confirmed &#10003;</h2>
+<p id="pc-summary" style="line-height:1.7"></p>
+<p><strong>Made to order &mdash; please allow 7&ndash;10 business days for your order to be made, plus transit time for delivery.</strong></p>
+<p style="font-size:13px">Questions? Email <a href="mailto:heartsidestitch@gmail.com">heartsidestitch@gmail.com</a> or text/call (910) 489-0452.</p>
+</div>
 
 <p>Prefer to order through Faire? Find us on <a href="https://heartsidestitch.faire.com" style="color:var(--red);font-weight:700">Faire Direct</a>.</p>
 <p>Questions: <a href="mailto:heartsidestitch@gmail.com" style="color:var(--red);font-weight:700">heartsidestitch@gmail.com</a></p>
@@ -508,8 +541,13 @@ document.getElementById("wholesale-form").addEventListener("submit", function (e
   var store = document.getElementById("store").value.trim();
   var contact = document.getElementById("contact").value.trim();
   var email = document.getElementById("email").value.trim();
-  var address = document.getElementById("address").value.trim();
-  if (!store || !contact || !email || !address) {
+  var a1 = document.getElementById("address1").value.trim();
+  var a2 = document.getElementById("address2").value.trim();
+  var city = document.getElementById("city").value.trim();
+  var st = document.getElementById("state").value.trim().toUpperCase();
+  var zip = document.getElementById("zip").value.trim();
+  var address = [a1, a2, city, st, zip].filter(Boolean).join(", ");
+  if (!store || !contact || !email || !a1 || !city || !st || !zip) {
     showMessage(false, "Please fill in store name, contact name, email, and ship-to address.");
     return;
   }
@@ -599,5 +637,132 @@ ch.classList.add('active');activeCat=ch.getAttribute('data-cat');apply();
 groups.forEach(function(g){g.querySelector('.group-toggle').addEventListener('click',function(){setGroup(g,g.querySelector('.products').hidden);});});
 apply();
 })();
+</script>
+<script>
+var WS_NAMES = {"Alabama State Outline": "Alabama State Outline Embroidered Tee", "Alabama Yellowhammer": "Alabama Yellowhammer Tee", "Alaska Salmon": "Alaska Salmon Tee", "Alaska State Outline": "Alaska State Outline Embroidered Tee", "Arizona Cardinal": "Arizona Cardinal Embroidered Tee", "Arizona Saguaro Cactus": "Arizona Saguaro Cactus Tee", "Arizona State Outline": "Arizona State Outline Embroidered Tee", "Arkansas Diamond": "Arkansas Diamond Tee", "Arkansas State Outline": "Arkansas State Outline Embroidered Tee", "Atlanta Falcon": "Atlanta Falcon Embroidered Tee", "Baltimore Raven": "Baltimore Raven Embroidered Tee", "Buffalo Bill": "Buffalo Bison Embroidered Tee", "California Golden Poppy": "California Golden Poppy Tee", "California State Outline": "California State Outline Embroidered Tee", "Carolina Panther": "Carolina Black Panther Embroidered Tee", "Charleston Bridge": "Charleston Bridge Embroidered Tee", "Charlotte Crown": "Charlotte Crown Embroidered Tee", "Chicago Bear": "Chicago Bear Embroidered Tee", "Cincinnati Bengal": "Cincinnati Tiger Embroidered Tee", "Cleveland Brown": "Cleveland Bulldog Embroidered Tee", "Colorado Rocky Mountain": "Colorado Rocky Mountain Tee", "Colorado State Outline": "Colorado State Outline Embroidered Tee", "Connecticut State Outline": "Connecticut State Outline Embroidered Tee", "Connecticut Whale": "Connecticut Whale Tee", "Dallas Cowboy": "Dallas Cowboy Embroidered Tee", "Delaware Blue Hen": "Delaware Blue Hen Tee", "Delaware State Outline": "Delaware State Outline Embroidered Tee", "Denver Blucifer": "Denver Blucifer Embroidered Tee", "Denver Bronco": "Denver Horse Embroidered Tee", "Detroit Lion": "Detroit Lion Embroidered Tee", "Florida Orange": "Florida Orange Tee", "Florida State Outline": "Florida State Outline Embroidered Tee", "Georgia Peach": "Georgia Peach Embroidered Tee", "Georgia State Outline": "Georgia State Outline Embroidered Tee", "Green Bay Packer": "Green Bay Cheese Wedge Embroidered Tee", "Hawaii Hibiscus": "Hawaii Hibiscus Tee", "Hawaii State Outline": "Hawaii State Outline Embroidered Tee", "Houston Texan": "Houston Longhorn Embroidered Tee", "Idaho Potato": "Idaho Potato Tee", "Idaho State Outline": "Idaho State Outline Embroidered Tee", "Illinois Bean": "Illinois Bean Tee", "Illinois State Outline": "Illinois State Outline Embroidered Tee", "Indiana Checkered Flag": "Indiana Checkered Flag Tee", "Indiana State Outline": "Indiana State Outline Embroidered Tee", "Indianapolis Colt": "Indianapolis Colt Embroidered Tee", "Iowa Corn": "Iowa Corn Tee", "Iowa State Outline": "Iowa State Outline Embroidered Tee", "Jacksonville Jaguar": "Jacksonville Jaguar Embroidered Tee", "Kansas City Chief": "Kansas City Arrowhead Embroidered Tee", "Kansas State Outline": "Kansas State Outline Embroidered Tee", "Kansas Sunflower": "Kansas Sunflower Tee", "Kentucky Racing Horse": "Kentucky Racing Horse Tee", "Kentucky State Outline": "Kentucky State Outline Embroidered Tee", "Las Vegas Dice": "Las Vegas Dice Embroidered Tee", "Las Vegas Raider": "Las Vegas Pirate Embroidered Tee", "Los Angeles Charger": "Los Angeles Lightning Bolt Embroidered Tee", "Los Angeles Ram": "Los Angeles Ram Embroidered Tee", "Louisiana Fleur-de-lis": "Louisiana Fleur-de-lis Tee", "Louisiana State Outline": "Louisiana State Outline Embroidered Tee", "Maine Lobster": "Maine Lobster Tee", "Maine State Outline": "Maine State Outline Embroidered Tee", "Maryland Blue Crab": "Maryland Blue Crab Embroidered Tee", "Maryland State Outline": "Maryland State Outline Embroidered Tee", "Massachusetts Lighthouse": "Massachusetts Lighthouse Tee", "Massachusetts State Outline": "Massachusetts State Outline Embroidered Tee", "Miami Dolphin": "Miami Dolphin Embroidered Tee", "Michigan Great Lakes": "Michigan Great Lakes Tee", "Michigan State Outline": "Michigan State Outline Embroidered Tee", "Minnesota Loon": "Minnesota Loon Tee", "Minnesota State Outline": "Minnesota State Outline Embroidered Tee", "Minnesota Viking": "Minnesota Viking Ship Embroidered Tee", "Mississippi Magnolia": "Mississippi Magnolia Tee", "Mississippi State Outline": "Mississippi State Outline Embroidered Tee", "Missouri Gateway Arch": "Missouri Gateway Arch Tee", "Missouri State Outline": "Missouri State Outline Embroidered Tee", "Montana State Outline": "Montana State Outline Embroidered Tee", "Montana Trout": "Montana Trout Tee", "Nebraska Sandhill Crane": "Nebraska Sandhill Crane Tee", "Nebraska State Outline": "Nebraska State Outline Embroidered Tee", "Nevada Silver Star": "Nevada Silver Star Tee", "Nevada State Outline": "Nevada State Outline Embroidered Tee", "New England Patriot": "New England Lantern Embroidered Tee", "New Hampshire Old Man": "New Hampshire Old Man Tee", "New Hampshire State Outline": "New Hampshire State Outline Embroidered Tee", "New Jersey Goldfinch": "New Jersey Goldfinch Tee", "New Jersey State Outline": "New Jersey State Outline Embroidered Tee", "New Mexico State Outline": "New Mexico State Outline Embroidered Tee", "New Mexico Zia Sun": "New Mexico Zia Sun Tee", "New Orleans Saint": "New Orleans Fleur-de-Lis Embroidered Tee", "New York Giant": "New York Skyline Embroidered Tee", "New York Jet": "New York Jet Plane Embroidered Tee", "New York State Outline": "New York State Outline Embroidered Tee", "New York Statue of Liberty": "New York Statue of Liberty Embroidered Tee", "North Carolina Cardinal": "North Carolina Cardinal Embroidered Tee", "North Carolina State Outline": "North Carolina State Outline Embroidered Tee", "North Dakota State Outline": "North Dakota State Outline Embroidered Tee", "North Dakota Wheat Sheaf": "North Dakota Wheat Sheaf Tee", "Ohio Buckeye": "Ohio Buckeye Tee", "Ohio State Outline": "Ohio State Outline Embroidered Tee", "Oklahoma Oil Rig": "Oklahoma Oil Rig Tee", "Oklahoma State Outline": "Oklahoma State Outline Embroidered Tee", "Oregon Douglas Fir": "Oregon Douglas Fir Tee", "Oregon State Outline": "Oregon State Outline Embroidered Tee", "Outer Banks Lighthouse": "Outer Banks Lighthouse Embroidered Tee", "Pennsylvania Liberty Bell": "Pennsylvania Liberty Bell Tee", "Pennsylvania State Outline": "Pennsylvania State Outline Embroidered Tee", "Philadelphia Eagle": "Philadelphia Bald Eagle Embroidered Tee", "Pittsburgh Steeler": "Pittsburgh Steel Beam Embroidered Tee", "Raleigh Acorn": "Raleigh Acorn Embroidered Tee", "Rhode Island Anchor": "Rhode Island Anchor Tee", "Rhode Island State Outline": "Rhode Island State Outline Embroidered Tee", "San Francisco 49er": "San Francisco Gold Pan Embroidered Tee", "San Francisco Golden Gate": "San Francisco Golden Gate Embroidered Tee", "Seattle Seahawk": "Seattle Osprey Embroidered Tee", "South Carolina Palmetto": "South Carolina Palmetto Tee", "South Carolina State Outline": "South Carolina State Outline Embroidered Tee", "South Dakota Rushmore": "South Dakota Rushmore Tee", "South Dakota State Outline": "South Dakota State Outline Embroidered Tee", "Tampa Bay Buccaneer": "Tampa Bay Pirate Ship Embroidered Tee", "Tennessee Guitar": "Tennessee Guitar Tee", "Tennessee State Outline": "Tennessee State Outline Embroidered Tee", "Tennessee Titan": "Tennessee Three Stars Embroidered Tee", "Texas Armadillo": "Texas Armadillo Tee", "Texas State Outline": "Texas State Outline Embroidered Tee", "Utah Arch": "Utah Arch Tee", "Utah State Outline": "Utah State Outline Embroidered Tee", "Vermont Maple Leaf": "Vermont Maple Leaf Tee", "Vermont State Outline": "Vermont State Outline Embroidered Tee", "Virginia Dogwood": "Virginia Dogwood Tee", "Virginia State Outline": "Virginia State Outline Embroidered Tee", "Washington Commander": "Washington Monument Embroidered Tee", "Washington Rainier": "Washington Rainier Tee", "Washington State Outline": "Washington State Outline Embroidered Tee", "West Virginia Ridge": "West Virginia Ridge Tee", "West Virginia State Outline": "West Virginia State Outline Embroidered Tee", "Wisconsin Cheese": "Wisconsin Cheese Tee", "Wisconsin State Outline": "Wisconsin State Outline Embroidered Tee", "Wyoming Geyser": "Wyoming Geyser Tee", "Wyoming State Outline": "Wyoming State Outline Embroidered Tee"};
+var WS_WORKER = "https://heartside-square-production.heartsidestitch.workers.dev";
+var WS_APP_ID = "sq0idp-Jy0UUNTvB_tWeMb0Rb-v5g";
+var WS_LOCATION_ID = "LPCV122D2Z4HK";
+var wsCard = null, wsPayBusy = false;
+function wsMoney(n) { return "$" + n.toFixed(2); }
+function wsPayMsg(text, isErr) {
+  var m = document.getElementById("pay-message");
+  m.textContent = text;
+  m.className = isErr ? "err" : "";
+}
+function wsTotals() {
+  var sub = parseFloat((document.getElementById("t-subtotal").textContent || "").replace(/[^0-9.]/g, "")) || 0;
+  var tot = parseFloat((document.getElementById("t-total").textContent || "").replace(/[^0-9.]/g, "")) || 0;
+  return { sub: sub, tot: tot };
+}
+function wsUpdatePayBtn() {
+  var t = wsTotals();
+  var btn = document.getElementById("pay-btn");
+  var type = document.getElementById("order-type").value;
+  var min = MINIMUMS[type];
+  btn.textContent = t.tot > 0 ? "Pay " + wsMoney(t.tot) + " now" : "Pay now";
+  btn.disabled = wsPayBusy || !wsCard || t.sub < min;
+}
+document.getElementById("wholesale-form").addEventListener("input", wsUpdatePayBtn);
+document.getElementById("wholesale-form").addEventListener("change", wsUpdatePayBtn);
+document.getElementById("add-item").addEventListener("click", function () { setTimeout(wsUpdatePayBtn, 0); });
+function wsLoadSquare() {
+  return new Promise(function (resolve, reject) {
+    if (window.Square) return resolve();
+    var s = document.createElement("script");
+    s.src = "https://web.squarecdn.com/v1/square.js";
+    s.onload = resolve;
+    s.onerror = function () { reject(new Error("Square SDK did not load")); };
+    document.head.appendChild(s);
+  });
+}
+async function wsInitCard() {
+  try {
+    await wsLoadSquare();
+    var payments = window.Square.payments(WS_APP_ID, WS_LOCATION_ID);
+    wsCard = await payments.card();
+    await wsCard.attach("#ws-card");
+    wsUpdatePayBtn();
+  } catch (e) {
+    wsPayMsg("Card payment is unavailable right now \u2014 please use Send order request instead, or email heartsidestitch@gmail.com.", true);
+  }
+}
+function wsCollectItems() {
+  var rows = document.querySelectorAll("#items .item-row");
+  var out = [];
+  for (var i = 0; i < rows.length; i++) {
+    var r = rowData(rows[i]);
+    if (r.unavailable) return { error: "One item is a crewneck for a design that is tee-only \u2014 please fix that row first." };
+    if (r.qty > 100) return { error: "Quantities are capped at 100 per line for online payment \u2014 split the row or send a request for larger orders." };
+    if (r.qty > 0) {
+      var item = { name: WS_NAMES[r.design.name], size: r.size, quantity: r.qty };
+      if (r.garment === "crewneck") item.garment = "crewneck";
+      out.push(item);
+    }
+  }
+  return { items: out };
+}
+async function wsPay() {
+  if (wsPayBusy || !wsCard) return;
+  var store = document.getElementById("store").value.trim();
+  var contact = document.getElementById("contact").value.trim();
+  var email = document.getElementById("email").value.trim();
+  var a1 = document.getElementById("address1").value.trim();
+  var a2 = document.getElementById("address2").value.trim();
+  var city = document.getElementById("city").value.trim();
+  var st = document.getElementById("state").value.trim().toUpperCase();
+  var zip = document.getElementById("zip").value.trim();
+  if (!store || !contact || !email || !a1 || !city || !st || !zip) { wsPayMsg("Please fill in store name, contact, email, and the full ship-to address before paying.", true); return; }
+  if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) { wsPayMsg("That email address doesn't look right \u2014 please check it.", true); return; }
+  if (!/^[A-Z]{2}$/.test(st)) { wsPayMsg("Please use the 2-letter state code for the ship-to address.", true); return; }
+  if (!/^[0-9]{5}(-[0-9]{4})?$/.test(zip)) { wsPayMsg("Please check the ZIP code.", true); return; }
+  var type = document.getElementById("order-type").value;
+  var t = wsTotals();
+  if (t.sub < MINIMUMS[type]) { wsPayMsg("Subtotal " + wsMoney(t.sub) + " is below the " + wsMoney(MINIMUMS[type]) + " minimum for this order type.", true); return; }
+  var got = wsCollectItems();
+  if (got.error) { wsPayMsg(got.error, true); return; }
+  if (!got.items.length) { wsPayMsg("Please add at least one item before paying.", true); return; }
+  wsPayBusy = true;
+  wsUpdatePayBtn();
+  wsPayMsg("Processing payment\u2026", false);
+  try {
+    var tok = await wsCard.tokenize();
+    if (tok.status !== "OK") throw new Error((tok.errors && tok.errors[0] && tok.errors[0].message) || "Card details could not be verified.");
+    var resp = await fetch(WS_WORKER + "/api/payment", {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({
+        sourceId: tok.token,
+        idempotencyKey: crypto.randomUUID(),
+        orderType: "wholesale",
+        returning: type === "reorder",
+        storeName: store,
+        resaleCertificate: document.getElementById("resale").value.trim(),
+        notes: document.getElementById("notes").value.trim(),
+        items: got.items,
+        buyer: { fullName: contact, email: email, address1: a1, address2: a2, city: city, state: st, postalCode: zip }
+      })
+    });
+    var data = await resp.json();
+    if (!resp.ok) throw new Error(data.error || "Payment failed");
+    document.getElementById("wholesale-form").hidden = true;
+    var conf = document.getElementById("pay-confirmation");
+    document.getElementById("pc-summary").textContent =
+      "Payment confirmed for " + store + " \u2014 " + wsMoney(data.amountCents / 100) + " (payment ID " + data.paymentId + "). A confirmation email is on its way to " + email + ". Your order is in the production queue now.";
+    conf.hidden = false;
+    conf.scrollIntoView({ behavior: "smooth", block: "start" });
+  } catch (e) {
+    var msg = e.message || "";
+    if (msg.indexOf("Failed to fetch") >= 0 || msg.indexOf("Load failed") >= 0 || e.name === "TypeError") {
+      wsPayMsg("Payment could not be confirmed \u2014 please check your bank before trying again. Do not retry yet: a charge may have gone through even though no confirmation was received.", true);
+    } else {
+      wsPayMsg("Payment failed: " + msg, true);
+    }
+    wsPayBusy = false;
+    wsUpdatePayBtn();
+  }
+}
+document.getElementById("pay-btn").addEventListener("click", wsPay);
+wsInitCard();
 </script>
 </body></html>
