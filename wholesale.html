@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="en"><head><link rel="icon" href="/favicon.ico" sizes="any"><link rel="apple-touch-icon" href="/apple-touch-icon.png"><script async src="https://www.googletagmanager.com/gtag/js?id=G-P3TKLW3RF9"></script><script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag('js',new Date());gtag('config','G-P3TKLW3RF9');</script><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Wholesale — Heartside Stitch</title>
-<meta name="description" content="Wholesale embroidered apparel from Heartside Stitch: place-inspired tees $15 and crewnecks $25 for gift shops, boutiques, and visitor centers. Made to order in 7–10 business days. Free shipping on orders of $250 or more.">
+<meta name="description" content="Wholesale embroidered apparel from Heartside Stitch: place-inspired tees $15 and crewnecks $25 for gift shops, boutiques, and visitor centers. Made to order in 7–10 business days. Free shipping on orders of $500 or more.">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;0,9..144,700;1,9..144,500;1,9..144,600&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <style>
 :root{--navy:#142b50;--red:#bf3c42;--cream:#faf9f5;--line:#e4e0d6;--ink:#1b2534}
@@ -131,7 +131,7 @@ footer{padding:38px 0;border-top:4px solid var(--red);margin-top:30px}
 <tr><th>Reorder minimum</th><td>$100</td></tr>
 <tr><th>Sizes</th><td>S / M / L / XL</td></tr>
 <tr><th>Production time</th><td>Made to order — 7–10 business days, plus transit</td></tr>
-<tr><th>Shipping (US)</th><td>Charged at our actual shipping cost on orders under $250. <strong>Orders of $250 or more ship free.</strong></td></tr>
+<tr><th>Shipping (US)</th><td>Charged at our actual shipping cost on orders under $500. <strong>Orders of $500 or more ship free.</strong></td></tr>
 <tr><th>Samples</th><td>One sample tee on request — just ask in the notes below</td></tr>
 </table>
 </section>
@@ -383,7 +383,7 @@ var DESIGNS = [{"name": "Alabama State Outline", "crew": false}, {"name": "Alaba
 var PRICES = { tee: 15, crewneck: 25 };
 var SHIP_FIRST_TEE = 4.95, SHIP_ADD_TEE = 2.20;
 var SHIP_FIRST_CREW = 8.79, SHIP_ADD_CREW = 2.50;
-var FREE_SHIP_MIN = 250;
+var FREE_SHIP_MIN = 500;
 var MINIMUMS = { opening: 150, reorder: 100 };
 var ENDPOINT = "https://formsubmit.co/ajax/2d9cae88af77aaf52a94ca20fe54136f";
 
@@ -517,9 +517,9 @@ function recalc() {
   document.getElementById("t-shipping").textContent =
     (c.subtotal >= FREE_SHIP_MIN && c.totalQty > 0) ? "FREE" : money(c.shipping);
   document.getElementById("ship-note").textContent =
-    c.subtotal <= 0 ? "Shipping is charged at our actual cost on orders under $250 \u2014 orders of $250 or more ship free." :
-    c.subtotal >= FREE_SHIP_MIN ? "Your order is $250 or more \u2014 shipping is free." :
-    "Add " + money(FREE_SHIP_MIN - c.subtotal) + " more to reach $250 and ship free.";
+    c.subtotal <= 0 ? "Shipping is charged at our actual cost on orders under $500 \u2014 orders of $500 or more ship free." :
+    c.subtotal >= FREE_SHIP_MIN ? "Your order is $500 or more \u2014 shipping is free." :
+    "Add " + money(FREE_SHIP_MIN - c.subtotal) + " more to reach $500 and ship free.";
   document.getElementById("t-total").textContent = money(c.total);
   var type = document.getElementById("order-type").value;
   document.getElementById("min-note").textContent =
